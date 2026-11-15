@@ -114,6 +114,17 @@
 
 > _Catálogo com mais de 60 validadores (guardrails) prontos para aplicações com LLMs, filtráveis por caso de uso, categoria de risco e tipo de conteúdo. Cobre detecção de PII, prompt injection, jailbreak, toxicidade e alucinações, além de validação de formatos como JSON, SQL e HTML, com geração de código para integrar os validadores escolhidos._
 
+### [#](https://github.com/microsoft/markitdown) MarkItDown
+
+**Tags:** [Markdown, LLM, Python, Conversão de Documentos]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-11-15
+
+**Previa:**
+
+> _Ferramenta open source da Microsoft, em Python, que converte PDF, Word, PowerPoint, Excel, imagens, áudio, HTML e outros formatos para Markdown, preservando a estrutura (títulos, listas, tabelas) para uso em LLMs e pipelines de análise de texto. Pode ser usada via CLI, como biblioteca ou como servidor MCP._
+
 ### [#](https://paperclip.ing/) Paperclip
 
 **Tags:** [Agentes de IA, Automação, Orquestração, Open Source]
