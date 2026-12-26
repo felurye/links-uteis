@@ -41,3 +41,16 @@
 **Previa:**
 
 > _Série de artigos sobre como implementar contract testing utilizando JSON Schemas e OpenAPI, com exemplos práticos e melhores práticas para garantir compatibilidade entre serviços._
+
+## Ferramentas/Docs
+
+### [#](https://matlack.io/pdf-tools/compare-pdfs) Matlack — Comparar PDFs
+
+**Tags:** [QA, PDF, Comparação visual]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-26
+
+**Previa:**
+
+> _Ferramenta de revisão manual para comparar, página por página, dois PDFs gerados por versões diferentes de um sistema. Compara dimensões, prévias visuais e texto selecionável. Processa os arquivos no navegador, sem cadastro. Aceita PDFs sem criptografia de até 20 páginas e 20 MB cada._
