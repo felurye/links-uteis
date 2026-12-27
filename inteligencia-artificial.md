@@ -13,6 +13,17 @@
 
 > _O artigo conta bastidores de como o Akita colocou em produção, em apenas uma semana, um sistema completo de newsletter, podcast, blog estático e bot no Discord trabalhando em pair programming com um agente de IA (Claude Code). Ele mostra por que “IA programando sozinha” leva a protótipos frágeis e defende que o que realmente funciona é aplicar Extreme Programming clássico - TDD, small releases, refactoring contínuo, CI e foco no processo - usando a IA como par de desenvolvimento para acelerar decisões e execução sem perder qualidade nem segurança._
 
+### [Spec-Driven Development: A Nova Arquitetura de Engenharia de Software na Era dos Agentes de IA – Parte 3 - Data Science Academy](https://blog.dsacademy.com.br/spec-driven-development-a-nova-arquitetura-de-engenharia-de-software-na-era-dos-agentes-de-ia-parte-3/)
+
+**Tags:** [Spec-Driven Development, Agentes de IA, Engenharia de Software, Arquitetura]
+**Nível:** Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Artigo da série sobre Spec-Driven Development que demonstra, na prática, como especificações orientam o trabalho de agentes de IA no desenvolvimento de software. Aborda ferramentas e fluxos para transformar especificações em fonte de verdade da implementação._
+
 ## Vídeos/Palestras
 
 ### [How the CEO of Obsidian Takes his Notes (Underrated Genius)](https://www.youtube.com/watch?v=Dq3R3uS0sQ4)
@@ -81,6 +92,17 @@
 
 > _Palestra do Dr. Matt Welsh no CS50 que discute o impacto dos modelos de linguagem grandes no futuro da programação e desenvolvimento de software._
 
+### [Spec-Driven Development: A Habilidade #1 para Devs de 2026 (Guia Completo)](https://www.youtube.com/watch?v=YFDp-smGYqQ)
+
+**Tags:** [Spec-Driven Development, Agentes de IA, Desenvolvimento de Software, Tutorial]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Vídeo do Waldemar Neto - Dev Lab que apresenta Spec-Driven Development como abordagem para desenvolvimento assistido por agentes de IA em 2026, com um guia completo do processo._
+
 ## Ferramentas/Docs
 
 ### [Claude Codex Settings](https://github.com/fcakyon/claude-codex-settings)
@@ -137,6 +159,39 @@
 **Previa:**
 
 > _Plataforma para gerenciar agentes de IA (Claude, Codex, Cursor, Gemini) como uma equipe de trabalho: define metas, hierarquia, orçamento por agente e log de auditoria das tarefas. A versão self-hosted é open source (licença MIT); a versão em nuvem está em lista de espera._
+
+### [Spec Kit - AI-Powered Specification-Driven Development Toolkit](https://speckit.org/)
+
+**Tags:** [Spec-Driven Development, Agentes de IA, Especificações, Desenvolvimento de Software]
+**Nível:** Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Toolkit para desenvolvimento orientado por especificações com agentes de IA. Transforma especificações em artefatos executáveis para ajudar equipes a construir software de maior qualidade com mais velocidade._
+
+### [Tech Lead's Club - Spec-Driven Development — Development Skill for AI Coding Agents | Agent Skills](https://agent-skills.techleads.club/skills/tlc-spec-driven/)
+
+**Tags:** [Spec-Driven Development, Agentes de IA, Planejamento, Implementação]
+**Nível:** Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Skill para agentes de programação orientados por especificações, com quatro fases adaptativas: especificar, projetar, listar tarefas e executar. Ajusta a profundidade do processo conforme a complexidade e solicita decisões de produto pendentes._
+
+### [Vibeflow | Desenvolvimento spec-driven para agentes de IA](https://www.vibeflow.run/pt-br/)
+
+**Tags:** [Spec-Driven Development, Agentes de IA, Especificações, Guardrails]
+**Nível:** Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Plataforma de desenvolvimento orientado por especificações para agentes de IA. Separa planejamento e codificação por meio de especificações, guardrails e auditorias, permitindo definir o que construir antes da execução._
 
 ## Cursos
 
