@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo/simbolo-fundo-escuro.svg">
+  <img src="assets/logo/simbolo-cor.svg" alt="" width="96" height="96">
+</picture>
+
 # Links Úteis
 
 Artigos, vídeos, cursos, livros e ferramentas de tecnologia e programação, organizados por área.
