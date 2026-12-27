@@ -526,6 +526,17 @@
 
 > _Remove fundo, limpa e amplia imagens._
 
+### [Converter imagem em texto - Invertexto](https://www.invertexto.com/converter-imagem-em-texto)
+
+**Tags:** [IA, Imagem, OCR]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Extrai o texto de imagens com OCR em seis idiomas, direto no navegador, sem enviar o arquivo a um servidor. Funciona mal com letra de mão._
+
 ### [Dzine](https://www.dzine.ai/)
 
 **Tags:** [IA, Imagem, Edição]
