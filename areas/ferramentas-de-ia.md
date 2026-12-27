@@ -535,7 +535,7 @@
 
 **Previa:**
 
-> _Ferramenta online que usa OCR para extrair textos de imagens._
+> _Extrai o texto de imagens com OCR em seis idiomas, direto no navegador, sem enviar o arquivo a um servidor. Funciona mal com letra de mão._
 
 ### [Dzine](https://www.dzine.ai/)
 

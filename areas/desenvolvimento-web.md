@@ -48,18 +48,31 @@
 
 > _Catálogo com mais de mil APIs públicas, testadas diariamente e organizadas por tema, com filtros por preço e tipo de autenticação._
 
+## Prática/Exercícios
+
+### [Sys DOJO](https://sysdojo.io/)
+
+**Tags:** [System Design, Arquitetura, Entrevistas, Exercícios]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Plataforma em português com desafios de System Design e simulações de entrevista, feitos em um canvas e avaliados por IA. O plano grátis dá 2 exercícios e 2 entrevistas por mês._
+
 ## Cursos
 
 ### [Codédex](https://www.codedex.io/)
 
 **Tags:** [Python, HTML, CSS, JavaScript]
 **Nível:** Iniciante
-**Gratuito:** Sim
+**Gratuito:** Não
 **Data:** 2026-12-27
 
 **Previa:**
 
-> _Plataforma interativa para aprender Python, HTML, CSS e JavaScript por meio de aulas em formato de aventura, com exercícios, pontos de experiência e conquistas._
+> _Plataforma em inglês com cursos interativos de Python, HTML, CSS, JavaScript e outras linguagens, em formato de aventura. O plano grátis libera só os primeiros capítulos._
 
 ### [System Design - Designed to Scale](https://designed-to-scale.vercel.app/)
 
