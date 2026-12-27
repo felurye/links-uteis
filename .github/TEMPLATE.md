@@ -45,6 +45,19 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 > _Breve descrição do conteúdo_
 
+## Prática/Exercícios
+
+### [Título](link)
+
+**Tags:** [exemplo, exercício]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim/Não
+**Data:** AAAA-MM-DD
+
+**Previa:**
+
+> _Breve descrição do conteúdo_
+
 ## Cursos
 
 ### [Título](link)
@@ -102,6 +115,19 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 ### [Título](link)
 
 **Tags:** [exemplo, comunidade]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim/Não
+**Data:** AAAA-MM-DD
+
+**Previa:**
+
+> _Breve descrição do conteúdo_
+
+## Roadmaps
+
+### [Título](link)
+
+**Tags:** [exemplo, roadmap]
 **Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim/Não
 **Data:** AAAA-MM-DD
