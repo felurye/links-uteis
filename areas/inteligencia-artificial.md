@@ -217,6 +217,17 @@
 
 > _Semana dedicada à Inteligência Artificial do curso CS50x, cobrindo conceitos de prompt engineering, sistemas de IA, redes neurais e transformers._
 
+### [Curso gratuito de IA Generativa com JavaScript - Microsoft](https://techcommunity.microsoft.com/blog/desenvolvedoresbr/curso-gratuito-de-ia-generativa-com-javascript---domine-a-cria%c3%a7%c3%a3o-de-aplica%c3%a7%c3%b5es-/4273396)
+
+**Tags:** [IA Generativa, JavaScript, LangChain.js, Azure]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Artigo em português que apresenta, episódio por episódio, a série de vídeos Generative AI with JavaScript: LLMs, engenharia de prompt, RAG, LangChain.js, modelos locais com Ollama e Azure._
+
 ### [The Basics of Generative AI - HKS SLATE](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai)
 
 **Tags:** [IA Generativa, Harvard, Fundamentos, Educação, HKS]

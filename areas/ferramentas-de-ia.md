@@ -403,6 +403,17 @@
 
 > _API de transcrição de fala para pessoas desenvolvedoras._
 
+### [SpeakApp - Instagram Transcript](https://speakapp.com/t/tools/instagram-transcript)
+
+**Tags:** [IA, Voz e Música, Transcrição]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Transcreve o áudio de Reels públicos do Instagram em mais de 50 idiomas, sem cadastro. Considera até 2 minutos de cada vídeo._
+
 ### [Speechify](https://speechify.com/)
 
 **Tags:** [IA, Voz e Música, Texto para Voz]
