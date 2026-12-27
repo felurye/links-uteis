@@ -1,0 +1,67 @@
+{%- assign is_area = false -%}
+{%- if page.path contains '.md' %}{% assign is_area = true %}{% endif -%}
+{%- assign repo = site.github.repository_url -%}
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if is_area %}{{ page.title | escape_once }} · {% endif %}Links Úteis</title>
+    <meta name="description" content="{% if is_area %}Links recomendados sobre {{ page.title | escape_once }}.{% else %}Links úteis de tecnologia e programação, organizados por área.{% endif %}">
+    <link rel="icon" href="https://felurye.com.br/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+    <script src="{{ '/assets/filter.js' | relative_url }}" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Principal">
+        {% if is_area %}<a href="{{ '/' | relative_url }}">← Todas as áreas</a>{% else %}<a href="https://felurye.com.br/" target="_blank" rel="noopener">← Portfólio</a>{% endif %}
+        <input id="filter" type="search" aria-label="Filtrar por título, tag ou texto" placeholder="{% if is_area %}Filtrar nesta área{% else %}Buscar em todas as áreas{% endif %}">
+        {% if is_area %}<a href="{{ repo }}/blob/HEAD/{{ page.path }}" target="_blank" rel="noopener">Ver .md</a>{% else %}<a href="{{ repo }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+      </nav>
+    </header>
+    <p id="filter-status" role="status"></p>
+    <main>
+{%- if is_area -%}
+  {%- comment -%} Agrupa o HTML gerado do .md em seções (h2) e cards (h3), para o .md continuar puro. {%- endcomment -%}
+  {%- assign sections = content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' | remove: '<hr />' | split: '<h2' %}
+{{ sections[0] }}
+  {%- if sections.size > 2 %}
+<nav class="chips" aria-label="Seções">
+    {%- for section in sections offset: 1 %}
+      {%- assign attrs = section | split: '"' %}
+      {%- assign heading = section | split: '</h2>' | first | split: '>' | last %}
+  <a href="#{{ attrs[1] }}">{{ heading }}</a>
+    {%- endfor %}
+</nav>
+  {%- endif %}
+  {%- for section in sections offset: 1 %}
+    {%- assign cards = section | split: '<h3' %}
+<section>
+<h2{{ cards[0] }}
+    {%- for card in cards offset: 1 %}
+      {%- assign parts = card | replace: '<p><strong>Previa:</strong></p>', '' | split: '<strong>Tags:</strong> [' %}
+<article class="card">
+<h3{{ parts[0] }}
+      {%- if parts.size > 1 %}
+        {%- assign raw_tags = parts[1] | split: ']' | first %}
+        {%- assign tags = raw_tags | split: ',' %}
+<span class="chips">{% for tag in tags %}<button type="button">{{ tag | strip }}</button> {% endfor %}</span>
+{{ parts[1] | remove_first: raw_tags | remove_first: ']' }}
+      {%- endif %}
+</article>
+    {%- endfor %}
+</section>
+  {%- endfor %}
+{%- else %}
+{{ content }}
+{%- endif %}
+    </main>
+    <footer>
+      Feito com ☕ por <a href="https://felurye.com.br/" target="_blank" rel="noopener">felurye</a> · <a href="{{ repo }}/issues/new" target="_blank" rel="noopener">Sugerir um link</a>
+    </footer>
+  </body>
+</html>

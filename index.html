@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<h1>Links Úteis</h1>
+<p class="lead">Artigos, vídeos, cursos e ferramentas de tecnologia e programação, organizados por área.</p>
+{% assign areas = site.pages | where_exp: "p", "p.path contains '.md'" | sort: "path" %}
+<ul class="grid">
+{%- for area in areas %}
+  <li><a class="card" href="{{ area.url | relative_url }}">{{ area.title | escape_once }}</a></li>
+{%- endfor %}
+</ul>

@@ -1,0 +1,70 @@
+/* Paleta e fontes de felurye.com.br; claro/escuro segue o sistema. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(hsl(34 33% 95%), hsl(24 25% 10%));
+  --card: light-dark(hsl(36 30% 92%), hsl(24 20% 14%));
+  --border: light-dark(hsl(30 20% 82%), hsl(24 20% 20%));
+  --text: light-dark(hsl(24 20% 20%), hsl(34 20% 88%));
+  --muted: light-dark(hsl(24 12% 37%), hsl(34 15% 62%));
+  --primary: light-dark(hsl(24 60% 38%), hsl(28 70% 55%));
+  --chip: light-dark(hsl(20 40% 90%), hsl(20 25% 20%));
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 Nunito, sans-serif;
+  overflow-wrap: anywhere;
+}
+a { color: var(--primary); }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+
+header { border-bottom: 1px solid var(--border); }
+header nav, main, footer { max-width: 64rem; margin: auto; padding: 1.25rem; }
+header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; }
+#filter { flex: 0 1 24rem; padding: .5rem 1rem; background: var(--card); border: 1px solid var(--border); border-radius: 1rem; color: var(--text); font: inherit; }
+#filter-status { margin: 1rem 0 0; text-align: center; color: var(--muted); }
+#filter-status:empty { display: none; }
+header a { color: var(--muted); text-decoration: none; }
+header a:hover { color: var(--primary); }
+footer { padding-block: 3rem; text-align: center; color: var(--muted); }
+
+h1 {
+  margin: 2.5rem 0 1rem;
+  font: 400 clamp(1.1rem, 5vw, 2rem)/1.5 "Press Start 2P", monospace;
+  text-align: center;
+  overflow-wrap: normal;
+}
+h2 { margin: 3rem 0 1rem; font-size: 1.5rem; }
+h3 { margin: 0; font-size: 1.2rem; line-height: 1.4; }
+.lead { max-width: 34rem; margin: 0 auto 3rem; text-align: center; font-size: 1.15rem; color: var(--muted); }
+
+.card { display: block; padding: 1.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 1rem; }
+article.card { margin-bottom: 1rem; }
+.card h3 a { color: var(--text); text-decoration: none; }
+.card:hover { border-color: var(--primary); }
+.card h3 a:hover { color: var(--primary); }
+.card p { margin: .75rem 0 0; font-size: .9rem; color: var(--muted); }
+.card blockquote { margin: 0; }
+.card blockquote p { font-size: 1rem; }
+.card em { font-style: normal; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.grid .card { height: 100%; color: var(--text); font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+main > .chips { justify-content: center; margin-top: 1.5rem; }
+.chips > * { padding: .15rem .7rem; background: var(--chip); border-radius: 1rem; font-size: .85rem; color: var(--text); text-decoration: none; }
+.chips > button { border: 0; font-family: inherit; cursor: pointer; }
+.chips > button:hover { color: var(--primary); }
+.chips > a { padding: .3rem 1rem; background: var(--card); border: 1px solid var(--border); }
+.chips > a:hover { border-color: var(--primary); }
+.card p .chips { margin-bottom: .6rem; }
+.card p .chips ~ strong ~ strong::before { content: "· "; }
+
+@media (max-width: 40rem) { #filter { order: 1; flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
