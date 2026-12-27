@@ -1,6 +1,6 @@
 # 🌀 Clojure
 
-## Cursos e Exercícios
+## Cursos
 
 ### [Clojure Camp](https://clojure.camp/)
 
@@ -16,7 +16,7 @@
 ### [Exercises - Clojure Camp](https://exercises.clojure.camp/)
 
 **Tags:** [Clojure, Exercícios, Prática]
-**Nível:** Todos
+**Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim
 **Data:** 2026-03-21
 

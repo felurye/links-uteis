@@ -2,42 +2,70 @@
 
 ## Artigos/Tutoriais
 
-### [CSS FlexBox: Um Guia Visual](https://www.alura.com.br/artigos/css-guia-do-flexbox)
+### [A Complete Guide to CSS Grid Layout - CSS-Tricks](https://css-tricks.com/complete-guide-css-grid-layout/)
+
+**Tags:** [CSS, Grid, Layout]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Vamos aprender os fundamentos do CSS Flexbox para alinhamento e posicionamento, e como utilizar suas funcionalidades corretamente._
+> _Guia de referência com todas as propriedades do CSS Grid, do contêiner aos itens, acompanhadas de ilustrações._
 
-### [Guia de Unidades no CSS](https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+### [Flexbox CSS: Guia Completo - Alura](https://www.alura.com.br/artigos/css-guia-do-flexbox)
 
-**Previa:**
-
-> _Existem algumas unidades que provavelmente você já está acostumado, como o famoso pixel! Nesse post, abordaremos todas as unidades de medidas presentes atualmente e como elas podem nos ajudar durante sua jornada como desenvolvedor web. Antes de prosseguirmos, precisamos entender qual a diferença entre medida absoluta e medida relativa._
-
-### [Grid](https://developer.mozilla.org/pt-BR/docs/Web/CSS/grid)
-
-**Previa:**
-
-> _A propriedade grid do CSS é uma abreviação das propriedades que definem todas as propriedades da grade explícita (grid-template-rows, grid-template-columns, e grid-template-areas), e todas as propriedades implícitas da grade (grid-auto-rows, grid-auto-columns, e grid-auto-flow), em uma única declaração._
-
-### [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+**Tags:** [CSS, Flexbox, Layout]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system._
+> _Guia visual do Flexbox em português, com as propriedades do contêiner e dos itens e exemplos de uso._
+
+### [Guia de Unidades no CSS - Alura](https://www.alura.com.br/artigos/guia-de-unidades-no-css)
+
+**Tags:** [CSS, Unidades, Responsividade]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Explica as unidades absolutas e relativas do CSS e quando usar cada uma._
+
+### [Propriedade grid - MDN](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/grid)
+
+**Tags:** [CSS, Grid, MDN]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Referência da propriedade abreviada grid, com sintaxe, valores aceitos, exemplos e compatibilidade entre navegadores._
 
 ## Prática/Exercícios
 
-### [Flexbo Froggy](https://flexboxfroggy.com/#pt-br)
+### [Flexbox Froggy](https://flexboxfroggy.com/#pt-br)
+
+**Tags:** [CSS, Flexbox, Jogo]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Flexbox Froggy, um jogo onde você pode ajudar Froggy e seus amigos ao
-> escrever código CSS! Guie o sapo à vitória-régia na direita usando a propriedade
-> justify-content, que alinha itens horizontalmente._
+> _Jogo para aprender Flexbox escrevendo CSS para levar os sapos até as folhas certas._
 
-### [Grid Gerden](https://cssgridgarden.com/)
+### [Grid Garden](https://cssgridgarden.com/#pt-br)
+
+**Tags:** [CSS, Grid, Jogo]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Grid Garden, where you write CSS code to grow your carrot garden! Water only the areas that have carrots by using the grid-column-start property._
+> _Jogo para aprender CSS Grid escrevendo código para regar uma horta de cenouras._

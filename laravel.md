@@ -1,23 +1,49 @@
 # 🧱 Laravel
 
-## Artigos
+## Artigos/Tutoriais
 
-### [Como adicionar template manualmente no laravel](https://medium.com/@mauriciorodrigues_74512/como-adicionar-template-manualmente-no-laravel-e187493ee740)
+### [Blade Templates - Laravel](https://laravel.com/docs/blade)
 
-**Previa:**
-
-> _Olá galerinha nesse artigo quero mostar como adicionar um template manualmente no laravel, nesse tutorial irei utilizar a versão do laravel 5.7 e o template Fashe da colorlib, onde você irá encontrar gratuitamente no link: https://colorlib.com/wp/template/fashe/_
-
-### [Envio de E-mails no Laravel](https://blog.especializati.com.br/envio-de-e-mails-no-laravel/)
-
-**Previa:**
-
-> _Sem dúvidas algo que praticamente toda aplicação precisa fazer hora ou outra é enviar e-mails, esse é um recurso fundamental para a maioria das aplicações. O Laravel fornece uma simples implementação de envios de e-mails, graças a biblioteca SwiftMailer, que provê diversos tipos de drivers como: SMTP, Mailgun, SparkPost, Amazon SES, PHP’s mail e sendmail._
-
-## Videoaulas
-
-### [Formulário de Contato com Laravel 5.4](https://www.youtube.com/watch?v=VMq9licFYqk) - [Guia Código](https://www.youtube.com/channel/UCot7SYG8mCagiQ_OUvHdnqg)
+**Tags:** [Laravel, Blade, Templates]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Aprenda a criar um formulário de contato e a enviar e-mail com Laravel 5.4 nessa aula do Guia Código._
+> _Documentação do Blade, o sistema de templates do Laravel, com layouts, componentes e diretivas para montar as telas._
+
+### [Mail - Laravel](https://laravel.com/docs/mail)
+
+**Tags:** [Laravel, E-mail, Documentação]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Documentação do envio de e-mails no Laravel, da configuração dos serviços de envio à criação e ao teste das mensagens._
+
+### [Validation - Laravel](https://laravel.com/docs/validation)
+
+**Tags:** [Laravel, Validação, Formulários]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Documentação da validação de dados no Laravel, essencial para formulários como o de contato._
+
+## Cursos
+
+### [Laravel From Scratch (2026 Edition) - Laracasts](https://laracasts.com/series/laravel-from-scratch-2026)
+
+**Tags:** [Laravel, PHP, Curso]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso em inglês para aprender Laravel do zero, com autenticação, filas, testes e deploy, a partir do Laravel 12._

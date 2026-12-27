@@ -1,25 +1,27 @@
 # 💼 GitHub & Portfólio
 
-## Geradores de Perfil
+## Artigos/Tutoriais
 
-### [Profile README Generator](https://profile-readme-generator.com/)
+### [Gerenciar o README do seu perfil - GitHub Docs](https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
-**Tags:** [GitHub, Portfólio, Gerador, Ferramenta]
+**Tags:** [GitHub, Perfil, README]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Passo a passo oficial para criar, editar e remover o README que aparece no topo do seu perfil do GitHub._
+
+## Ferramentas/Docs
+
+### [Profile README Generator](https://profile-readme-generator.com/pt-BR)
+
+**Tags:** [GitHub, Portfólio, Gerador]
 **Nível:** Iniciante
 **Gratuito:** Sim
 **Data:** 2026-03-20
 
 **Previa:**
 
-> _Ferramenta online para gerar um README profissional e atrativo para seu perfil do GitHub, com múltiplos templates, seções customizáveis e suporte a badges, estatísticas e links sociais._
-
-### [Profilinator - GitHub Profile Generator](https://profilinator.rishav.dev/)
-
-**Tags:** [GitHub, Portfólio, Gerador, Ferramenta]
-**Nível:** Iniciante
-**Gratuito:** Sim
-**Data:** 2026-03-20
-
-**Previa:**
-
-> _Gerador interativo de perfis GitHub com suporte a múltiplas linguagens de programação, skills, projetos e integração com ferramentas de estatísticas, oferecendo templates modernos e responsivos._
+> _Gerador online de README para o perfil do GitHub, com seções personalizáveis, badges, estatísticas e links sociais._

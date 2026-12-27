@@ -35,6 +35,17 @@
 
 > _Outro Rataque apresenta o Obsidian como um sistema de gestão de conhecimento pessoal (segundo cérebro) e demonstra, na prática, o fluxo que usa para capturar, conectar e organizar informações._
 
+### [How the CEO of Obsidian Takes his Notes (Underrated Genius)](https://www.youtube.com/watch?v=Dq3R3uS0sQ4)
+
+**Tags:** [Obsidian, Produtividade, Notas, Palestras]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-04-04
+
+**Previa:**
+
+> _Vídeo sobre como o CEO da Obsidian organiza suas notas e utiliza a ferramenta Obsidian para gerenciar informações de forma eficiente e produtiva._
+
 ### [Segundo Cérebro com IA: Ganhe SUPER-PODERES (Claude Code + Obsidian)](https://www.youtube.com/watch?v=8NOxb2WV95I)
 
 **Tags:** [Obsidian, Claude Code, IA, Segundo Cérebro, Automação]

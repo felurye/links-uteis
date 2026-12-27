@@ -1,73 +1,155 @@
 # ☕ Java
 
-## Videoaulas
-
-### [Java Básico - Loiane Training](https://loiane.training/curso/java-basico)
-
-**Previa:**
-
-> _Curso gratuito completo de Java Básico e Orientação à Objetos com 69 aulas totalizando 23 horas de conteúdo. Aborda desde introdução até tratamento de erros e exceções, com código disponível no GitHub._
-
-### [Java Intermediário - Loiane Training](https://loiane.training/curso/java-intermediario)
-
-**Previa:**
-
-> _Aprofunde seus conhecimentos em Java com este curso intermediário que cobre Enumeradores, Threads, Strings e Classes Utilitárias. 50 aulas com 8 horas 50 minutos de conteúdo, 100% gratuito._
-
-### [Java POO - Playlist Programação](https://www.youtube.com/playlist?list=PLNCSWIsR6ADI_wMAx9F-Iu8Hs9HHxj4sb)
-
-**Previa:**
-
-> _Playlist dedicada aos conceitos de Programação Orientada à Objetos em Java, com foco em classes, objetos, herança, polimorfismo e abstração._
-
-### [Java Completo - Gustavo Guanabara](https://www.youtube.com/playlist?list=PLHz_AreHm4dkqe2aR0tQK74m8SFe-aGsY)
-
-**Previa:**
-
-> _Série completa de Java do renomado instrutor Gustavo Guanabara, cobrindo desde fundamentos até tópicos avançados da linguagem Java._
-
-### [Java Iniciante - Loiane Groner](https://www.youtube.com/playlist?list=PLiFLtuN04BS2pgvdO2W7s6HEGhNojtk0F)
-
-**Previa:**
-
-> _Excelente playlist para iniciantes em Java, começando pelos conceitos mais básicos da linguagem, variáveis, tipos de dados, operadores e estruturas de controle._
-
-### [Java Avançado - Loiane Groner](https://www.youtube.com/playlist?list=PLiFLtuN04BS0ENOAIL2NiqNNV0FmUKZH-)
-
-**Previa:**
-
-> _Aprofunde seus conhecimentos em Java com tópicos avançados da linguagem, explorando recursos avançados e padrões de programação profissionais._
-
-### [Java Orientado a Objetos - Loiane Groner](https://www.youtube.com/playlist?list=PLiFLtuN04BS2bWB9UcIrun35kV080KoKU)
-
-**Previa:**
-
-> _Série focada em Programação Orientada a Objetos em Java, explorando conceitos fundamentais como classes, objetos, encapsulamento, herança e polimorfismo através de exemplos práticos._
-
-### [Estrutura de Dados com Java - Loiane Training](https://loiane.training/curso/estrutura-de-dados)
-
-**Previa:**
-
-> _Aprenda estruturas de dados e algoritmos em Java com 51 aulas totalizando 8 horas 58 minutos. Cobre arrays, pilhas, filas, listas encadeadas e muito mais, com aplicação prática em projetos reais._
+## Vídeos/Palestras
 
 ### [Aulões Spring Boot - Giuliana Bezerra](https://www.youtube.com/playlist?list=PLiFLtuN04BS2yfbo3HYLNq_O1zDq9RRQi)
 
+**Tags:** [Java, Spring Boot, Spring Security, Testes]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
 **Previa:**
 
-> _Série de aulões dedicada ao Spring Boot, framework Java para desenvolvimento rápido de aplicações web._
+> _Aulões sobre serviços web com Spring, injeção de dependências, testes automatizados e segurança com Spring Security 6._
+
+### [Java Avançado - Giuliana Bezerra](https://www.youtube.com/playlist?list=PLiFLtuN04BS2bWB9UcIrun35kV080KoKU)
+
+**Tags:** [Java, Threads, Generics, Streams]
+**Nível:** Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Playlist sobre recursos avançados da linguagem: anotações, threads, generics, streams, proxy e programação orientada a aspectos._
+
+### [Microsserviços - Giuliana Bezerra](https://www.youtube.com/playlist?list=PLiFLtuN04BS2pgvdO2W7s6HEGhNojtk0F)
+
+**Tags:** [Microsserviços, Arquitetura, Kafka]
+**Nível:** Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Playlist sobre arquitetura de microsserviços, com fundamentos, CDC com Kafka Connect e padrões como Transactional Outbox e Strangler Fig._
+
+### [Spring Boot - Giuliana Bezerra](https://www.youtube.com/playlist?list=PLiFLtuN04BS0ENOAIL2NiqNNV0FmUKZH-)
+
+**Tags:** [Java, Spring Boot, Testes]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Playlist sobre a arquitetura do Spring Boot, com tutorial rápido, injeção de dependências e testes automatizados._
+
+## Ferramentas/Docs
+
+### [Building an Application with Spring Boot](https://spring.io/guides/gs/spring-boot/)
+
+**Tags:** [Java, Spring Boot, Tutorial]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Guia oficial para criar uma aplicação Spring Boot com o mínimo de configuração._
+
+### [Learn Java - Dev.java](https://dev.java/learn/)
+
+**Tags:** [Java, Documentação, Oracle]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Tutoriais oficiais de Java mantidos pela Oracle, dos primeiros passos aos recursos mais recentes da linguagem._
+
+## Cursos
+
+### [Curso de Java + Spring - Fernanda Kipper](https://www.youtube.com/playlist?list=PLNCSWIsR6ADI_wMAx9F-Iu8Hs9HHxj4sb)
+
+**Tags:** [Java, Spring, Orientação a Objetos]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Playlist que vai dos fundamentos de Java e da orientação a objetos até projetos com Spring, autenticação com JWT e migrations._
+
+### [Curso de POO Java - Gustavo Guanabara (Curso em Vídeo)](https://www.youtube.com/playlist?list=PLHz_AreHm4dkqe2aR0tQK74m8SFe-aGsY)
+
+**Tags:** [Java, Orientação a Objetos, Curso]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso de Programação Orientada a Objetos que alterna aulas de teoria e de prática em Java._
+
+### [Estrutura de Dados com Java - Loiane Training](https://loiane.training/cursos/estrutura-de-dados)
+
+**Tags:** [Java, Estrutura de Dados, Algoritmos]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso com 51 aulas (cerca de 9 horas) que une teoria, uso em projetos reais e as estruturas já presentes na linguagem._
+
+### [Java Básico - Loiane Training](https://loiane.training/cursos/java-basico)
+
+**Tags:** [Java, Orientação a Objetos, Curso]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso com 69 aulas (cerca de 23 horas), da introdução à orientação a objetos e ao tratamento de exceções. Tem certificado e código no GitHub._
+
+### [Java Intermediário - Loiane Training](https://loiane.training/cursos/java-intermediario)
+
+**Tags:** [Java, Threads, Curso]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Continuação do Java Básico, com 50 aulas (cerca de 9 horas) sobre enumeradores, threads, strings e classes utilitárias._
 
 ## Roadmaps
 
-### [O que aprender para ser uma Desenvolvedora Java ☕](https://coggle.it/diagram/XvkiVJG51VxsyNZy/t/o-que-aprender-para-ser-uma-desenvolvedora-java-coffee)
+### [Java Roadmap - Roadmap.sh](https://roadmap.sh/java)
 
 **Tags:** [Java, Roadmap, Carreira]
-**Nível:** Todos
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Passo a passo do que estudar para se tornar uma pessoa desenvolvedora Java._
+
+### [O que aprender para ser uma desenvolvedora back-end com Java](https://coggle.it/diagram/XvkiVJG51VxsyNZy/t/o-que-aprender-para-ser-uma-desenvolvedora-java-coffee)
+
+**Tags:** [Java, Roadmap, Carreira]
+**Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim
 **Data:** 2026-03-20
 
 **Previa:**
 
-> _Roadmap visual em Coggle mostrando o caminho de aprendizado para se tornar uma desenvolvedora Java, abrangendo linguagem, frameworks, ferramentas e boas práticas._
+> _Mapa mental da comunidade Devs JavaGirl com o caminho de estudos para trabalhar com back-end em Java._
 
 ## Design Patterns
 
@@ -80,4 +162,4 @@
 
 **Previa:**
 
-> _Guia completo e interativo sobre design patterns implementados em Java, com exemplos de código, explicações detalhadas e casos de uso prácticos para cada padrão._
+> _Catálogo de padrões de projeto em português, com explicação, exemplos de código em Java e casos de uso._

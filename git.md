@@ -2,48 +2,66 @@
 
 ## Artigos/Tutoriais
 
-### [Como fazer um README.md BONITÃO](https://medium.com/@raullesteves/github-como-fazer-um-readme-md-bonit%C3%A3o-c85c8f154f8)
+### [Como fazer um README.md BONITÃO](https://raullesteves.medium.com/github-como-fazer-um-readme-md-bonit%C3%A3o-c85c8f154f8)
+
+**Tags:** [README, Markdown, GitHub]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Neste artigo mostrarei como fazer um README.md bacanudo para aquele projeto que você tanto se orgulha. Chega de colocar uns textinhos sem jeito.
-> Falaremos um pouco sobre markdown e focaremos em formatação, imagens, GIFs, links, listas, quotes, tasklists e código, tudo isso no nosso amigão, o README.md._
+> _Mostra como montar um README atraente com Markdown: formatação, imagens, GIFs, listas, citações, tarefas e código._
 
-### [Alterar repositório remoto git](https://pt.stackoverflow.com/questions/111842/alterar-reposit%C3%B3rio-remoto-git)
+### [Desenvolvimento baseado em trunk - Atlassian](https://www.atlassian.com/br/continuous-delivery/continuous-integration/trunk-based-development)
 
-**Previa:**
-
-> _Estou usando uma ferramenta online para fazer o controle de versão do meu repositório git, gostaria de alterar o remoto para usar outra referência.
-> Como alterar o repositório remoto (origin) do git?_
-
-### [Por que você deveria usar git rebase](https://medium.com/vtex-lab/por-que-voc%C3%AA-deveria-usar-git-rebase-d75b41e900f2)
+**Tags:** [Trunk-Based Development, Gitflow, Integração Contínua]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Os conflitos surgem quando duas pessoas fazem alterações em um mesmo arquivo. No caso de arquivos de texto, esses conflitos ocorrem quando as duas partes alteram a mesma linha do arquivo. Existem ferramentas para resolver esses conflitos de forma automática, mas em alguns casos, isso não é possível._
+> _Explica o desenvolvimento baseado em trunk, com merges pequenos e frequentes na branch principal, e o que o diferencia do Gitflow._
 
-### [GitFlow VS Trunk-Based-Development](https://medium.com/@vafrcor2009/gitflow-vs-trunk-based-development-3beff578030b)
+### [Gerenciar repositórios remotos - GitHub Docs](https://docs.github.com/pt/get-started/git-basics/managing-remote-repositories)
+
+**Tags:** [Git, GitHub, Repositório Remoto]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Nowadays, versions control system (VCS) take important role in software engineer main tools to keep source-code management (maintainable purpose). There are some popular VCS on public such as CVS, SVN, Git, etc. In this article we will focus using Git version control to explain every examples about VCS Methodology._
+> _Guia oficial para adicionar, renomear e remover repositórios remotos e para trocar a URL do origin._
 
-## Documentação
+### [Por que você deveria usar git rebase](https://medium.com/@alextercete/por-que-voc%C3%AA-deveria-usar-git-rebase-d75b41e900f2)
 
-### [Documentação GitHub em Português](https://docs.github.com/pt)
+**Tags:** [Git, Rebase, Conflitos]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Explica como surgem os conflitos no Git e como o rebase ajuda a resolvê-los aos poucos e a manter o histórico limpo._
+
+## Ferramentas/Docs
+
+### [Documentação do GitHub em português](https://docs.github.com/pt)
 
 **Tags:** [GitHub, Documentação, Git]
-**Nível:** Todos
+**Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim
 **Data:** 2026-03-21
 
 **Previa:**
 
-> _Documentação oficial e completa do GitHub em português, cobrindo todos os recursos, guias e referências para uso da plataforma._
+> _Documentação oficial do GitHub em português, com guias e referências de todos os recursos da plataforma._
 
 ## Prática/Exercícios
 
-### [Learn Git Branching](http://learngitbranching.js.org/)
+### [Learn Git Branching](https://learngitbranching.js.org/)
 
 **Tags:** [Git, Branching, Interativo, Visualização]
 **Nível:** Iniciante
@@ -52,7 +70,7 @@
 
 **Previa:**
 
-> _Ferramenta visual e interativa para aprender os conceitos de branching do Git por meio de exercícios práticos e desafios progressivos diretamente no navegador._
+> _Ferramenta visual e interativa para aprender branches do Git com desafios progressivos no navegador._
 
 ## Cursos
 
@@ -65,4 +83,4 @@
 
 **Previa:**
 
-> _Plataforma de aprendizado estruturado com exercícios práticos e desafios para dominar Git e GitHub do básico ao avançado._
+> _Plataforma com exercícios e desafios para aprender Git e GitHub do básico ao avançado._

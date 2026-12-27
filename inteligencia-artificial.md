@@ -11,7 +11,7 @@
 
 **Previa:**
 
-> _O artigo conta bastidores de como o Akita colocou em produção, em apenas uma semana, um sistema completo de newsletter, podcast, blog estático e bot no Discord trabalhando em pair programming com um agente de IA (Claude Code). Ele mostra por que “IA programando sozinha” leva a protótipos frágeis e defende que o que realmente funciona é aplicar Extreme Programming clássico - TDD, small releases, refactoring contínuo, CI e foco no processo - usando a IA como par de desenvolvimento para acelerar decisões e execução sem perder qualidade nem segurança._
+> _Bastidores de como Fabio Akita colocou em produção, em uma semana, newsletter, podcast, blog e bot no Discord em par com o Claude Code. Defende TDD, entregas pequenas, refatoração e CI para usar IA sem perder qualidade nem segurança._
 
 ### [Spec-Driven Development: A Nova Arquitetura de Engenharia de Software na Era dos Agentes de IA – Parte 3 - Data Science Academy](https://blog.dsacademy.com.br/spec-driven-development-a-nova-arquitetura-de-engenharia-de-software-na-era-dos-agentes-de-ia-parte-3/)
 
@@ -25,17 +25,6 @@
 > _Artigo da série sobre Spec-Driven Development que demonstra, na prática, como especificações orientam o trabalho de agentes de IA no desenvolvimento de software. Aborda ferramentas e fluxos para transformar especificações em fonte de verdade da implementação._
 
 ## Vídeos/Palestras
-
-### [How the CEO of Obsidian Takes his Notes (Underrated Genius)](https://www.youtube.com/watch?v=Dq3R3uS0sQ4)
-
-**Tags:** [Obsidian, Produtividade, Notas, Palestras]
-**Nível:** Intermediário
-**Gratuito:** Sim
-**Data:** 2026-04-04
-
-**Previa:**
-
-> _Vídeo sobre como o CEO da Obsidian organiza suas notas e utiliza a ferramenta Obsidian para gerenciar informações de forma eficiente e produtiva._
 
 ### [How I Use Obsidian + Claude Code to Run My Life](https://www.youtube.com/watch?v=6MBq1paspVU)
 
@@ -70,16 +59,16 @@
 
 > _Playlist YouTube com recursos sobre como integrar IA Generativa de forma eficaz no processo de ensino e aprendizagem em contextos educacionais._
 
-### [GPT-4 - How does it work, and how do I build apps with it? - CS50 Tech Talk](https://www.youtube.com/watch?v=vw-KWfKwvTQ)
+### [Deep Dive into LLMs like ChatGPT - Andrej Karpathy](https://www.youtube.com/watch?v=7xTGNNLPyMI)
 
-**Tags:** [GPT-4, IA Generativa, Desenvolvimento, CS50, Tutorial]
-**Nível:** Intermediário
+**Tags:** [LLM, IA Generativa, Fundamentos]
+**Nível:** Iniciante/Intermediário
 **Gratuito:** Sim
-**Data:** 2026-05-19
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Palestra do CS50 que aborda conceitos fundamentais do GPT-4 e oferece orientações práticas sobre como construir aplicações utilizando essa tecnologia._
+> _Andrej Karpathy explica, para o público geral, como modelos como o ChatGPT são treinados e como pensar sobre o que eles fazem bem ou mal._
 
 ### [Large Language Models and The End of Programming - CS50 Tech Talk with Dr. Matt Welsh](https://www.youtube.com/watch?v=JhCl-GeT4jw)
 
@@ -125,7 +114,7 @@
 
 **Previa:**
 
-> _Catálogo de arquivos DESIGN.md com cores, tipografia, espaçamento, componentes e a lógica por trás deles, para que agentes de IA (Claude Code, Cursor, Codex, Gemini) construam páginas com visual consistente. Oferece catálogo navegável, templates Pro e geração de DESIGN.md privados._
+> _Catálogo de arquivos DESIGN.md com cores, tipografia, espaçamento e componentes, para que agentes de IA criem páginas com visual consistente. Oferece modelos Pro e arquivos privados._
 
 ### [Guardrails Hub](https://guardrailsai.com/hub)
 
@@ -136,7 +125,7 @@
 
 **Previa:**
 
-> _Catálogo com mais de 60 validadores (guardrails) prontos para aplicações com LLMs, filtráveis por caso de uso, categoria de risco e tipo de conteúdo. Cobre detecção de PII, prompt injection, jailbreak, toxicidade e alucinações, além de validação de formatos como JSON, SQL e HTML, com geração de código para integrar os validadores escolhidos._
+> _Catálogo com mais de 60 validadores para aplicações com LLMs, que cobrem dados pessoais, prompt injection, jailbreak, toxicidade, alucinações e formatos como JSON e SQL._
 
 ### [MarkItDown](https://github.com/microsoft/markitdown)
 
@@ -147,7 +136,7 @@
 
 **Previa:**
 
-> _Ferramenta open source da Microsoft, em Python, que converte PDF, Word, PowerPoint, Excel, imagens, áudio, HTML e outros formatos para Markdown, preservando a estrutura (títulos, listas, tabelas) para uso em LLMs e pipelines de análise de texto. Pode ser usada via CLI, como biblioteca ou como servidor MCP._
+> _Ferramenta open source da Microsoft, em Python, que converte PDF, Word, PowerPoint, Excel, imagens, áudio e HTML em Markdown para uso com LLMs. Funciona por CLI, biblioteca ou servidor MCP._
 
 ### [Paperclip](https://paperclip.ing/)
 
@@ -158,18 +147,18 @@
 
 **Previa:**
 
-> _Plataforma para gerenciar agentes de IA (Claude, Codex, Cursor, Gemini) como uma equipe de trabalho: define metas, hierarquia, orçamento por agente e log de auditoria das tarefas. A versão self-hosted é open source (licença MIT); a versão em nuvem está em lista de espera._
+> _Plataforma open source para gerenciar agentes de IA como uma equipe, com metas, hierarquia, orçamento por agente e registro das tarefas._
 
-### [Spec Kit - AI-Powered Specification-Driven Development Toolkit](https://speckit.org/)
+### [Spec Kit - GitHub](https://github.com/github/spec-kit)
 
-**Tags:** [Spec-Driven Development, Agentes de IA, Especificações, Desenvolvimento de Software]
+**Tags:** [Spec-Driven Development, Agentes de IA, Especificações, Open Source]
 **Nível:** Intermediário/Avançado
 **Gratuito:** Sim
 **Data:** 2026-12-27
 
 **Previa:**
 
-> _Toolkit para desenvolvimento orientado por especificações com agentes de IA. Transforma especificações em artefatos executáveis para ajudar equipes a construir software de maior qualidade com mais velocidade._
+> _Toolkit open source do GitHub para desenvolvimento orientado por especificações com agentes de IA._
 
 ### [Tech Lead's Club - Spec-Driven Development — Development Skill for AI Coding Agents | Agent Skills](https://agent-skills.techleads.club/skills/tlc-spec-driven/)
 
@@ -180,7 +169,7 @@
 
 **Previa:**
 
-> _Skill para agentes de programação orientados por especificações, com quatro fases adaptativas: especificar, projetar, listar tarefas e executar. Ajusta a profundidade do processo conforme a complexidade e solicita decisões de produto pendentes._
+> _Skill para agentes de programação com quatro fases: especificar, projetar, listar tarefas e executar. Ajusta a profundidade do processo à complexidade da tarefa._
 
 ### [Vibeflow | Desenvolvimento spec-driven para agentes de IA](https://www.vibeflow.run/pt-br/)
 
@@ -191,30 +180,31 @@
 
 **Previa:**
 
-> _Plataforma de desenvolvimento orientado por especificações para agentes de IA. Separa planejamento e codificação por meio de especificações, guardrails e auditorias, permitindo definir o que construir antes da execução._
+> _Plugin open source para agentes como Claude Code, Cursor e Copilot que separa planejamento e codificação por meio de especificações, guardrails e auditorias._
 
 ## Cursos
 
-### [Anthropic courses](https://anthropic.skilljar.com)
+### [Claude Academy](https://academy.claude.com/)
 
-**Tags:** [Inteligência Artificial, Anthropic, Claude Code]
-**Nível:** Básico/Intermediário/Avançado
+**Tags:** [Inteligência Artificial, Claude, Curso]
+**Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Skilljar é um sistema de gestão de aprendizagem com conteúdo educacional da Anthropic. A plataforma permite uma experiências de aprendizagem interativa e com acompanhamento de progresso relacionada a todo ecossistema claude._
+> _Cursos e tutoriais gratuitos da Anthropic sobre IA e Claude, do uso no dia a dia ao desenvolvimento. Substitui o antigo site no Skilljar._
 
-### [CS50 Extension - Week 10: Artificial Intelligence](https://cs50.harvard.edu/extension/2025/spring/weeks/10/)
+### [CS50 Extension - Week 10: Artificial Intelligence](https://cs50.harvard.edu/extension/2026/spring/weeks/10/)
 
-**Tags:** [CS50, Inteligência Artificial, IA, Algoritmos, Harvard]
+**Tags:** [CS50, Inteligência Artificial, Algoritmos, Harvard]
 **Nível:** Intermediário
 **Gratuito:** Sim
-**Data:** 2026-05-19
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Semana 10 do curso CS50 Extension ofertado pela Harvard Extension School, focado em Inteligência Artificial com aulas sobre prompt engineering, large language models e deep learning._
+> _Semana de IA do curso CS50 da Harvard Extension School (edição 2026), com engenharia de prompt, IA generativa, árvores de decisão, minimax e machine learning._
 
 ### [CS50x - Artificial Intelligence Week](https://cs50.harvard.edu/x/weeks/ai/)
 

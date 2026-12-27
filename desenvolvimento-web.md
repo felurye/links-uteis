@@ -1,25 +1,54 @@
 # 🌐 Desenvolvimento Web
 
-## Apostilas
+## Artigos/Tutoriais
 
-### [Desenvolvimento Web com HTML, CSS e JavaScript](https://www.caelum.com.br/apostila-html-css-javascript/)
+### [Aprendendo desenvolvimento web - MDN](https://developer.mozilla.org/pt-BR/docs/Learn_web_development)
+
+**Tags:** [HTML, CSS, JavaScript, MDN]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _A Caelum oferece cursos de TI desde 2004 em todo o Brasil. É conhecida por seus cursos nas áreas de Java, mobile, front-end, .NET, agile, além de cursos online. Temos diversas apostilas abertas para download e consulta gratuita._
+> _Trilha da MDN em português com o que uma pessoa iniciante precisa para aprender HTML, CSS e JavaScript._
 
-## Roadmaps
+### [Arquitetura baseada em microsserviços - Whimsical](https://whimsical.com/arquitetura-baseada-em-microsservicos-LxhyGPUwg3x5ghrc4s6WM4)
 
-### [Roadmap.sh - Developer Roadmaps](https://roadmap.sh/)
-
-**Tags:** [Roadmap, Carreira, Desenvolvimento]
-**Nível:** Todos
+**Tags:** [Arquitetura, Microsserviços, Design]
+**Nível:** Avançado
 **Gratuito:** Sim
 **Data:** 2026-03-20
 
 **Previa:**
 
-> _Coleção abrangente de roadmaps de aprendizado para diferentes especialidades em desenvolvimento (front-end, back-end, DevOps, etc.), com recomendações de recursos e ferramentas._
+> _Quadro visual sobre arquitetura de microsserviços, com diagramas de como dividir a aplicação em serviços independentes._
+
+### [Learn Next.js](https://nextjs.org/learn)
+
+**Tags:** [Next.js, React, Tutorial]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso oficial e gratuito de Next.js, em inglês, que ensina o framework construindo uma aplicação._
+
+## Ferramentas/Docs
+
+### [Free Public APIs](https://freepublicapis.com/)
+
+**Tags:** [APIs, Desenvolvimento, Ferramenta]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Catálogo com mais de mil APIs públicas, testadas diariamente e organizadas por tema, com filtros por preço e tipo de autenticação._
+
+## Roadmaps
 
 ### [Backend Roadmap - Roadmap.sh](https://roadmap.sh/backend)
 
@@ -30,43 +59,15 @@
 
 **Previa:**
 
-> _Roadmap detalhado para desenvolvimento backend, cobrindo linguagens de programação, frameworks, bancos de dados, autenticação, APIs e práticas de deploy._
+> _Roteiro de estudos para back-end, com linguagens, frameworks, bancos de dados, autenticação, APIs e deploy._
 
-## Tutoriais
+### [Roadmap.sh - Developer Roadmaps](https://roadmap.sh/)
 
-### [Criando um Blog com Next.js e Markdown - DIO](https://dio.dev/criando-um-blog-com-nextjs-e-markdown)
-
-**Tags:** [Next.js, React, Blog, Tutorial]
-**Nível:** Intermediário
+**Tags:** [Roadmap, Carreira, Desenvolvimento]
+**Nível:** Iniciante/Intermediário/Avançado
 **Gratuito:** Sim
 **Data:** 2026-03-20
 
 **Previa:**
 
-> _Tutorial prático sobre como criar um blog estático usando Next.js e Markdown, incluindo setup do projeto, renderização de conteúdo e otimizações._
-
-## Ferramentas/Docs
-
-### [Free Public APIs](https://freepublicapis.com/)
-
-**Tags:** [APIs, Desenvolvimento, Ferramenta]
-**Nível:** Todos
-**Gratuito:** Sim
-**Data:** 2026-12-27
-
-**Previa:**
-
-> _Catálogo com mais de mil APIs públicas para estudantes e desenvolvedores, testadas diariamente e organizadas por tema, com filtros por preço e tipo de autenticação._
-
-## Arquitetura
-
-### [Arquitetura Baseada em Microsserviços - Whimsical](https://whimsical.com/arquitetura-baseada-em-microsservicos-LxhyGPUwg3x5ghrc4s6WM4)
-
-**Tags:** [Arquitetura, Microsserviços, Design]
-**Nível:** Avançado
-**Gratuito:** Sim
-**Data:** 2026-03-20
-
-**Previa:**
-
-> _Diagrama e explicação visual sobre arquitetura de microsserviços, mostrando como estruturar aplicações escaláveis e desacopladas com múltiplos serviços independentes._
+> _Coleção de roteiros de estudo para diferentes áreas (front-end, back-end, DevOps e outras), com recomendações de materiais._

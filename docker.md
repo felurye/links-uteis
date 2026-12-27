@@ -2,30 +2,61 @@
 
 ## Artigos/Tutoriais
 
-### [Como instalar e configurar o Laravel com o Docker Compose no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-20-04-pt)
+### [Boas práticas de build - Docker Docs](https://docs.docker.com/build/building/best-practices/)
+
+**Tags:** [Docker, Dockerfile, Boas Práticas]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Conteinerizar um aplicativo se refere ao processo de adaptar um aplicativo e seus componentes com a finalidade de conseguir executá-lo em ambientes leves, conhecidos como contêineres. Esses ambientes são isolados e descartáveis e podem ser aproveitados para desenvolver, testar e implantar aplicativos para a produção._
+> _Recomendações oficiais para escrever Dockerfiles limpos e confiáveis._
 
-### [Docker e Docker Composer na Prática – Criando um Ambiente Laravel](https://fullcycle.com.br/docker-e-docker-composer-na-pratica-criando-ambiente-laravel/)
+### [Docker Compose Quickstart](https://docs.docker.com/compose/gettingstarted/)
 
-**Previa:**
-
-> _Durante muito tempo, tarefas como configurar um ótimo ambiente de desenvolvimento foram consideradas um grande desafio para desenvolvedores de todos os níveis. Softwares, compiladores, IDEs, banco de dados e principalmente: A compatibilidade com os ambientes de produção._
-
----
-
-## Vídeos/Palestras
-
-### [Docker e Docker Compose na Prática: Criando Ambiente Laravel](https://www.youtube.com/watch?v=YsA1zmSB-G8&ab_channel=SchoolofNet)
+**Tags:** [Docker Compose, Contêineres, Tutorial]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Nessa aula ao vivo aprenderemos na prática criar do zero um ambiente utilizando Docker e Docker-compose. Vamos subir nosso ambiente de desenvolvimento em segundos._
+> _Tutorial oficial e prático de Docker Compose, da definição das dependências da aplicação aos comandos do dia a dia._
 
-### [Ambiente com Laravel usando Docker](https://www.youtube.com/watch?v=cmuS6tg__so&ab_channel=NyxTechnology)
+### [Laravel Sail](https://laravel.com/docs/sail)
+
+**Tags:** [Laravel, Docker, Ambiente Local]
+**Nível:** Iniciante/Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
 
 **Previa:**
 
-> _Instalação de um ambiente local para Laravel usando Docker._
+> _Documentação do Sail, a interface de linha de comando do Laravel para rodar o ambiente de desenvolvimento em Docker._
+
+## Cursos
+
+### [Docker Learn](https://docs.docker.com/learn/)
+
+**Tags:** [Docker, Contêineres, Documentação]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Trilhas de aprendizado, vídeos e guias práticos da documentação oficial do Docker._
+
+## Roadmaps
+
+### [Docker Roadmap - Roadmap.sh](https://roadmap.sh/docker)
+
+**Tags:** [Docker, Roadmap, DevOps]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Passo a passo visual do que estudar para aprender Docker, dos fundamentos ao uso em produção._
