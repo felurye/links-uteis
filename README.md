@@ -43,9 +43,10 @@ O GitHub Pages converte os `.md` de `areas/` com Jekyll a cada push na `main`, s
 | Arquivo | Função |
 | --- | --- |
 | `areas/` | Os links, com um arquivo por área |
-| `_config.yml` | Mantém os endereços do site sem a pasta `areas/` |
+| `_config.yml` | Mantém os endereços do site sem a pasta `areas/` e deixa os arquivos para agentes fora do site |
 | `index.html` | Página inicial com a lista de áreas |
 | `_layouts/default.html` | Estrutura das páginas e dos cards |
 | `assets/` | Estilos e filtro de busca |
+| `AGENTS.md` | Instruções do projeto para agentes de IA (`CLAUDE.md` aponta para ele) |
 | `.agents/skills/link-curator/SKILL.md` | Regras para agentes de IA adicionarem links |
 | `.github/workflows/link-curator.yml` | Valida os links da issue e abre o pull request (requisitos no início do arquivo) |

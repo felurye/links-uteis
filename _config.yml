@@ -4,3 +4,6 @@ defaults:
       path: areas
     values:
       permalink: /:basename:output_ext
+
+# Instruções para agentes não viram páginas.
+exclude: [AGENTS.md, CLAUDE.md]
