@@ -1,6 +1,8 @@
+# ⚡ JavaScript
+
 ## Artigos
 
-### [#](https://medium.com/@luizrafael391/como-usar-o-javascript-corretamente-no-uri-bf94de08d9e9) Como usar o javaScript corretamente no URI
+### [Como usar o javaScript corretamente no URI](https://medium.com/@luizrafael391/como-usar-o-javascript-corretamente-no-uri-bf94de08d9e9)
 
 **Previa:**
 
@@ -8,7 +10,7 @@
 
 ## Design Patterns
 
-### [#](https://www.dofactory.com/javascript/design-patterns/facade) Design Patterns: Facade - DoFactory
+### [Design Patterns: Facade - DoFactory](https://www.dofactory.com/javascript/design-patterns/facade)
 
 **Tags:** [Design Patterns, JavaScript, Facade]
 **Nível:** Intermediário

@@ -1,8 +1,8 @@
-# Clojure
+# 🌀 Clojure
 
 ## Cursos e Exercícios
 
-### [#](https://clojure.camp/) Clojure Camp
+### [Clojure Camp](https://clojure.camp/)
 
 **Tags:** [Clojure, Educação, Programação]
 **Nível:** Iniciante
@@ -13,7 +13,7 @@
 
 > _Plataforma educacional focada em ensinar Clojure de forma prática e interativa._
 
-### [#](https://exercises.clojure.camp/) Exercises - Clojure Camp
+### [Exercises - Clojure Camp](https://exercises.clojure.camp/)
 
 **Tags:** [Clojure, Exercícios, Prática]
 **Nível:** Todos

@@ -4,9 +4,11 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ---
 
+# 🚀 Nome da Área
+
 ## Artigos/Tutoriais
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, tutorial]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -19,7 +21,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Vídeos/Palestras
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, palestra]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -32,7 +34,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Ferramentas/Docs
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, ferramenta]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -45,7 +47,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Cursos
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, curso]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -58,7 +60,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Livros
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, livro]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -71,7 +73,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Podcasts
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, podcast]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -84,7 +86,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Newsletters
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, newsletter]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -97,7 +99,7 @@ Utilize este template para criar novas áreas ou adicionar recomendações.
 
 ## Comunidades
 
-### [#](link) Título
+### [Título](link)
 
 **Tags:** [exemplo, comunidade]
 **Nível:** Iniciante/Intermediário/Avançado

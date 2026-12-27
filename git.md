@@ -1,26 +1,28 @@
+# 🌿 Git
+
 ## Artigos/Tutoriais
 
-### [#](https://medium.com/@raullesteves/github-como-fazer-um-readme-md-bonit%C3%A3o-c85c8f154f8) Como fazer um README.md BONITÃO
+### [Como fazer um README.md BONITÃO](https://medium.com/@raullesteves/github-como-fazer-um-readme-md-bonit%C3%A3o-c85c8f154f8)
 
 **Previa:**
 
 > _Neste artigo mostrarei como fazer um README.md bacanudo para aquele projeto que você tanto se orgulha. Chega de colocar uns textinhos sem jeito.
 > Falaremos um pouco sobre markdown e focaremos em formatação, imagens, GIFs, links, listas, quotes, tasklists e código, tudo isso no nosso amigão, o README.md._
 
-### [#](https://pt.stackoverflow.com/questions/111842/alterar-reposit%C3%B3rio-remoto-git) Alterar repositório remoto git
+### [Alterar repositório remoto git](https://pt.stackoverflow.com/questions/111842/alterar-reposit%C3%B3rio-remoto-git)
 
 **Previa:**
 
 > _Estou usando uma ferramenta online para fazer o controle de versão do meu repositório git, gostaria de alterar o remoto para usar outra referência.
 > Como alterar o repositório remoto (origin) do git?_
 
-### [#](https://medium.com/vtex-lab/por-que-voc%C3%AA-deveria-usar-git-rebase-d75b41e900f2) Por que você deveria usar git rebase
+### [Por que você deveria usar git rebase](https://medium.com/vtex-lab/por-que-voc%C3%AA-deveria-usar-git-rebase-d75b41e900f2)
 
 **Previa:**
 
 > _Os conflitos surgem quando duas pessoas fazem alterações em um mesmo arquivo. No caso de arquivos de texto, esses conflitos ocorrem quando as duas partes alteram a mesma linha do arquivo. Existem ferramentas para resolver esses conflitos de forma automática, mas em alguns casos, isso não é possível._
 
-### [#](https://medium.com/@vafrcor2009/gitflow-vs-trunk-based-development-3beff578030b) GitFlow VS Trunk-Based-Development
+### [GitFlow VS Trunk-Based-Development](https://medium.com/@vafrcor2009/gitflow-vs-trunk-based-development-3beff578030b)
 
 **Previa:**
 
@@ -28,7 +30,7 @@
 
 ## Documentação
 
-### [#](https://docs.github.com/pt) Documentação GitHub em Português
+### [Documentação GitHub em Português](https://docs.github.com/pt)
 
 **Tags:** [GitHub, Documentação, Git]
 **Nível:** Todos
@@ -41,7 +43,7 @@
 
 ## Prática/Exercícios
 
-### [#](http://learngitbranching.js.org/) Learn Git Branching
+### [Learn Git Branching](http://learngitbranching.js.org/)
 
 **Tags:** [Git, Branching, Interativo, Visualização]
 **Nível:** Iniciante
@@ -54,7 +56,7 @@
 
 ## Cursos
 
-### [#](https://gitmastery.me/) Git Mastery
+### [Git Mastery](https://gitmastery.me/)
 
 **Tags:** [Git, GitHub, Curso, Prática]
 **Nível:** Iniciante

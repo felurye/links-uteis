@@ -1,12 +1,14 @@
+# 🧱 Laravel
+
 ## Artigos
 
-### [#](https://medium.com/@mauriciorodrigues_74512/como-adicionar-template-manualmente-no-laravel-e187493ee740) Como adicionar template manualmente no laravel
+### [Como adicionar template manualmente no laravel](https://medium.com/@mauriciorodrigues_74512/como-adicionar-template-manualmente-no-laravel-e187493ee740)
 
 **Previa:**
 
 > _Olá galerinha nesse artigo quero mostar como adicionar um template manualmente no laravel, nesse tutorial irei utilizar a versão do laravel 5.7 e o template Fashe da colorlib, onde você irá encontrar gratuitamente no link: https://colorlib.com/wp/template/fashe/_
 
-### [#](https://blog.especializati.com.br/envio-de-e-mails-no-laravel/) Envio de E-mails no Laravel
+### [Envio de E-mails no Laravel](https://blog.especializati.com.br/envio-de-e-mails-no-laravel/)
 
 **Previa:**
 
@@ -14,7 +16,7 @@
 
 ## Videoaulas
 
-### [#](https://www.youtube.com/watch?v=VMq9licFYqk) Formulário de Contato com Laravel 5.4 - [Guia Código](https://www.youtube.com/channel/UCot7SYG8mCagiQ_OUvHdnqg)
+### [Formulário de Contato com Laravel 5.4](https://www.youtube.com/watch?v=VMq9licFYqk) - [Guia Código](https://www.youtube.com/channel/UCot7SYG8mCagiQ_OUvHdnqg)
 
 **Previa:**
 

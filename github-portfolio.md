@@ -1,8 +1,8 @@
-# GitHub & Portfólio
+# 💼 GitHub & Portfólio
 
 ## Geradores de Perfil
 
-### [#](https://profile-readme-generator.com/) Profile README Generator
+### [Profile README Generator](https://profile-readme-generator.com/)
 
 **Tags:** [GitHub, Portfólio, Gerador, Ferramenta]
 **Nível:** Iniciante
@@ -13,7 +13,7 @@
 
 > _Ferramenta online para gerar um README profissional e atrativo para seu perfil do GitHub, com múltiplos templates, seções customizáveis e suporte a badges, estatísticas e links sociais._
 
-### [#](https://profilinator.rishav.dev/) Profilinator - GitHub Profile Generator
+### [Profilinator - GitHub Profile Generator](https://profilinator.rishav.dev/)
 
 **Tags:** [GitHub, Portfólio, Gerador, Ferramenta]
 **Nível:** Iniciante

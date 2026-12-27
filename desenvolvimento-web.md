@@ -1,6 +1,8 @@
+# 🌐 Desenvolvimento Web
+
 ## Apostilas
 
-### [#](https://www.caelum.com.br/apostila-html-css-javascript/) Desenvolvimento Web com HTML, CSS e JavaScript
+### [Desenvolvimento Web com HTML, CSS e JavaScript](https://www.caelum.com.br/apostila-html-css-javascript/)
 
 **Previa:**
 
@@ -8,7 +10,7 @@
 
 ## Roadmaps
 
-### [#](https://roadmap.sh/) Roadmap.sh - Developer Roadmaps
+### [Roadmap.sh - Developer Roadmaps](https://roadmap.sh/)
 
 **Tags:** [Roadmap, Carreira, Desenvolvimento]
 **Nível:** Todos
@@ -19,7 +21,7 @@
 
 > _Coleção abrangente de roadmaps de aprendizado para diferentes especialidades em desenvolvimento (front-end, back-end, DevOps, etc.), com recomendações de recursos e ferramentas._
 
-### [#](https://roadmap.sh/backend) Backend Roadmap - Roadmap.sh
+### [Backend Roadmap - Roadmap.sh](https://roadmap.sh/backend)
 
 **Tags:** [Backend, Roadmap, Carreira]
 **Nível:** Intermediário
@@ -32,7 +34,7 @@
 
 ## Tutoriais
 
-### [#](https://dio.dev/criando-um-blog-com-nextjs-e-markdown) Criando um Blog com Next.js e Markdown - DIO
+### [Criando um Blog com Next.js e Markdown - DIO](https://dio.dev/criando-um-blog-com-nextjs-e-markdown)
 
 **Tags:** [Next.js, React, Blog, Tutorial]
 **Nível:** Intermediário
@@ -45,7 +47,7 @@
 
 ## Arquitetura
 
-### [#](https://whimsical.com/arquitetura-baseada-em-microsservicos-LxhyGPUwg3x5ghrc4s6WM4) Arquitetura Baseada em Microsserviços - Whimsical
+### [Arquitetura Baseada em Microsserviços - Whimsical](https://whimsical.com/arquitetura-baseada-em-microsservicos-LxhyGPUwg3x5ghrc4s6WM4)
 
 **Tags:** [Arquitetura, Microsserviços, Design]
 **Nível:** Avançado

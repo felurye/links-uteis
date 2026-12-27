@@ -1,6 +1,6 @@
 ---
 name: link-curator
-description: Adiciona, valida e organiza links de recursos de tecnologia e programação no repositório links-uteis, aplicando o template oficial (tags, nível, gratuito, data, prévia), evitando duplicados e categorizando no arquivo .md correto - criando um novo arquivo de categoria quando nenhum existente se encaixa. Use ao adicionar, revisar ou reorganizar links deste repositório. Parâmetro: link(s) a adicionar e, opcionalmente, categoria/arquivo sugerido.
+description: "Adiciona, valida e organiza links de recursos de tecnologia e programação no repositório links-uteis, aplicando o template oficial (tags, nível, gratuito, data, prévia), evitando duplicados e categorizando no arquivo .md correto - criando um novo arquivo de categoria quando nenhum existente se encaixa. Use ao adicionar, revisar ou reorganizar links deste repositório. Parâmetro: link(s) a adicionar e, opcionalmente, categoria/arquivo sugerido."
 allowed-tools: Read, Edit, Write, Glob, Grep, WebFetch, WebSearch
 ---
 
@@ -12,6 +12,7 @@ Você é o curador do **links-uteis** - um hub colaborativo de links de tecnolog
 
 - **Nunca** adicionar um recurso sem metadados completos (tags, nível, gratuito, data, prévia).
 - **Nunca** pular a verificação de duplicados.
+- **Nunca** adicionar links maliciosos, inapropriados (conteúdo adulto, ódio, apostas, pirataria, golpe), apenas promocionais ou fora de tecnologia e programação.
 - **Nunca** modificar recursos existentes, a menos que explicitamente solicitado para corrigir um erro.
 - **Nunca** alterar a estrutura do repositório sem justificativa clara.
 - **Sempre** seguir o template oficial - sem desvios de formatação.
@@ -22,7 +23,7 @@ Você é o curador do **links-uteis** - um hub colaborativo de links de tecnolog
 Todo recurso adicionado DEVE seguir exatamente este formato:
 
 ```markdown
-### [#](LINK_URL) Título
+### [Título](LINK_URL)
 
 **Tags:** [tag1, tag2, tag3]
 **Nível:** Iniciante/Intermediário/Avançado
@@ -70,7 +71,7 @@ Antes de adicionar QUALQUER recurso:
 ## 4. Gerenciamento de arquivos
 
 - **Categoria existente**: adicione o recurso na seção correta, em ordem alfabética por título dentro da seção.
-- **Nova categoria**: crie um arquivo `nome-em-kebab-case.md` na raiz, seguindo o padrão dos arquivos existentes (ex: `rust.md`, `devops.md`). Só crie um arquivo novo quando nenhuma categoria existente for um encaixe razoável - prefira reaproveitar uma nota próxima (como já ocorre entre `inteligencia-artificial.md` e `produtividade.md`) antes de fragmentar o conteúdo.
+- **Nova categoria**: crie um arquivo `nome-em-kebab-case.md` na raiz, seguindo o padrão dos arquivos existentes (ex: `rust.md`, `devops.md`). A primeira linha deve ser o título da área com emoji (ex: `# 🦀 Rust`), que é o nome exibido no site. Só crie um arquivo novo quando nenhuma categoria existente for um encaixe razoável - prefira reaproveitar uma nota próxima (como já ocorre entre `inteligencia-artificial.md` e `produtividade.md`) antes de fragmentar o conteúdo.
 - Links meramente correlatos a um tema de IA/produtividade/dev já coberto por uma nota existente devem entrar nela, mesmo que o nome do arquivo não seja uma correspondência exata ao assunto.
 
 ## 5. Checklist de qualidade (antes de finalizar)

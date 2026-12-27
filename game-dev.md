@@ -1,6 +1,8 @@
+# 🎮 Game Dev
+
 ## Videoaulas
 
-### [#](https://www.youtube.com/watch?v=_q6yrR_bNSE) Game Dev: Como começar?
+### [Game Dev: Como começar?](https://www.youtube.com/watch?v=_q6yrR_bNSE)
 
 **Tags:** [game-dev, youtube]
 **Nível:** Iniciante
@@ -13,7 +15,7 @@
 
 ## Tutoriais/Projetos
 
-### [#](https://guisalmeida.com/8-puzzle-a-game-in-java/) 8-Puzzle: A Game in Java - Gui de Almeida
+### [8-Puzzle: A Game in Java - Gui de Almeida](https://guisalmeida.com/8-puzzle-a-game-in-java/)
 
 **Tags:** [Java, Game Dev, Puzzle, Tutorial]
 **Nível:** Intermediário

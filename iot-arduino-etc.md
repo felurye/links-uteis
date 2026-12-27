@@ -1,12 +1,14 @@
+# 🔌 IoT, Arduino etc.
+
 ## Artigos/Tutoriais
 
-### [#](https://theiotprojects.com/connect-rfid-to-php-mysql-database-with-nodemcu-esp8266/) Connect RFID To PHP & MySQL Database With NodeMcu ESP8266
+### [Connect RFID To PHP & MySQL Database With NodeMcu ESP8266](https://theiotprojects.com/connect-rfid-to-php-mysql-database-with-nodemcu-esp8266/)
 
 **Previa:**
 
 > _In this tutorial, we will learn how to Connect RFID to PHP & MySQL Database with NodeMcu ESP8266. Here I have interfaced RFID-RC522 Module with NodeMcu ESP8266 and then I’m sending data of RFID to MySQL Database. Actually, we are just reading the serial data coming from NodeMcu ESP8266 and then publishing that to MySQL Database through python code. Unlike others, This project is Protable because we can access data from any device connected to the Internet. Basically, this project can store the Credentials of Students or employes._
 
-### [#](https://devcraze.com/tutorials/connecting-rfid-scanner-to-php-using-nodemcu-wifi-module/) Connecting RFID Scanner to PHP using NodeMcu Wifi Module
+### [Connecting RFID Scanner to PHP using NodeMcu Wifi Module](https://devcraze.com/tutorials/connecting-rfid-scanner-to-php-using-nodemcu-wifi-module/)
 
 **Previa:**
 
@@ -14,7 +16,7 @@
 
 ## Plataformas de Cursos / Treinamentos
 
-### [#](https://codeiot.org.br/) Code IoT
+### [Code IoT](https://codeiot.org.br/)
 
 **Previa:**
 
@@ -22,7 +24,7 @@
 
 ## Plataformas de Prototipagem
 
-### [#](https://www.tinkercad.com/) Tinkercad
+### [Tinkercad](https://www.tinkercad.com/)
 
 **Tags:** [Prototipagem, IoT, Arduino, Eletrônica]
 **Nível:** Iniciante
