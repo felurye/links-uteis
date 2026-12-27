@@ -162,7 +162,7 @@ Regras:
 - Não invente informações. Se não der para saber do que a página trata, não adicione o link.
 - Só acrescente: não altere nem remova recomendações existentes. Não use HTML e não edite nem crie arquivos fora de areas/.
 - Não faça commit nem abra pull request: isso é feito depois.
-- Você não tem acesso à internet: não diga que conferiu as páginas. Se o título e a descrição não deixarem claro se o conteúdo é gratuito, cite o link em "Links com aviso" como "gratuidade não confirmada".
+- Você não tem acesso à internet: não diga que conferiu as páginas. Se o título e a descrição não deixarem claro se o conteúdo é gratuito, adicione o link mesmo assim (use "Sim" se nada indicar cobrança) e cite-o também em "Links com aviso" como "gratuidade não confirmada".
 - Responda apenas com um resumo em Markdown, sem narrar o que está fazendo, com os títulos "## Links adicionados" (arquivo e seção), "## Links recusados" (com o motivo) e "## Links com aviso" (para conferência manual).
 
 Links validados (JSON):
