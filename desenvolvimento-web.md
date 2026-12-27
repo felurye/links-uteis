@@ -45,6 +45,19 @@
 
 > _Tutorial prático sobre como criar um blog estático usando Next.js e Markdown, incluindo setup do projeto, renderização de conteúdo e otimizações._
 
+## Ferramentas/Docs
+
+### [Free Public APIs](https://freepublicapis.com/)
+
+**Tags:** [APIs, Desenvolvimento, Ferramenta]
+**Nível:** Todos
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Catálogo com mais de mil APIs públicas para estudantes e desenvolvedores, testadas diariamente e organizadas por tema, com filtros por preço e tipo de autenticação._
+
 ## Arquitetura
 
 ### [Arquitetura Baseada em Microsserviços - Whimsical](https://whimsical.com/arquitetura-baseada-em-microsservicos-LxhyGPUwg3x5ghrc4s6WM4)
