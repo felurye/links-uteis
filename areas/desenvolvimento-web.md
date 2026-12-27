@@ -48,6 +48,19 @@
 
 > _Catálogo com mais de mil APIs públicas, testadas diariamente e organizadas por tema, com filtros por preço e tipo de autenticação._
 
+## Cursos
+
+### [System Design - Designed to Scale](https://designed-to-scale.vercel.app/)
+
+**Tags:** [System Design, Arquitetura, Escalabilidade]
+**Nível:** Iniciante/Intermediário/Avançado
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso interativo com 40 lições em português, do caminho de uma requisição a cache, filas, sharding e consenso, com projetos como encurtador de URLs e sistema de chat._
+
 ## Roadmaps
 
 ### [Backend Roadmap - Roadmap.sh](https://roadmap.sh/backend)
