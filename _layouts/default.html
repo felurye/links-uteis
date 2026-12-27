@@ -8,7 +8,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% if is_area %}{{ page.title | escape_once }} · {% endif %}Links Úteis</title>
     <meta name="description" content="{% if is_area %}Links recomendados sobre {{ page.title | escape_once }}.{% else %}Links úteis de tecnologia e programação, organizados por área.{% endif %}">
-    <link rel="icon" href="https://felurye.com.br/favicon.ico">
+    <link rel="icon" href="{{ '/assets/logo/favicon.ico' | relative_url }}" sizes="32x32">
+    <link rel="icon" href="{{ '/assets/logo/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/assets/logo/apple-touch-icon.png' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700&display=swap">
@@ -18,11 +20,37 @@
   <body>
     <header>
       <nav aria-label="Principal">
-        {% if is_area %}<a href="{{ '/' | relative_url }}">← Todas as áreas</a>{% else %}<a href="https://felurye.com.br/" target="_blank" rel="noopener">← Portfólio</a>{% endif %}
+        {% if is_area %}<a href="{{ '/' | relative_url }}">← Todas as áreas</a>{% else %}<a class="logo" href="{{ '/' | relative_url }}"><picture><source srcset="{{ '/assets/logo/horizontal-fundo-escuro.svg' | relative_url }}" media="(prefers-color-scheme: dark)"><img src="{{ '/assets/logo/horizontal-cor.svg' | relative_url }}" width="113" height="56" alt="Links Úteis"></picture></a>{% endif %}
         <input id="filter" type="search" aria-label="Filtrar por título, tag ou texto" placeholder="{% if is_area %}Filtrar nesta área{% else %}Buscar em todas as áreas{% endif %}">
-        {% if is_area %}<a href="{{ repo }}/blob/HEAD/{{ page.path }}" target="_blank" rel="noopener">Ver .md</a>{% else %}<a href="{{ repo }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+        <div class="actions">
+          {% if is_area %}<a href="{{ repo }}/blob/HEAD/{{ page.path }}" target="_blank" rel="noopener">Ver .md</a>{% else %}<a href="{{ repo }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+          <button id="theme" type="button" aria-label="Tema escuro" title="Mudar tema" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18z"/></svg></button>
+        </div>
       </nav>
     </header>
+    <script>
+      // Fica aqui, e não em um arquivo à parte, para aplicar o tema antes de a página aparecer.
+      {
+        const key = 'links-uteis-theme', system = matchMedia('(prefers-color-scheme: dark)');
+        const button = document.getElementById('theme'), darkLogo = document.querySelector('.logo source');
+        let theme = null;
+        try { theme = localStorage.getItem(key); } catch {}
+        const isDark = () => (theme ? theme === 'dark' : system.matches);
+        const apply = () => {
+          document.documentElement.style.colorScheme = theme || '';
+          button.setAttribute('aria-pressed', isDark());
+          if (darkLogo) darkLogo.media = isDark() ? 'all' : 'not all';
+        };
+        button.onclick = () => {
+          theme = isDark() ? 'light' : 'dark';
+          try { localStorage.setItem(key, theme); } catch {}
+          apply();
+        };
+        system.addEventListener('change', apply);
+        button.hidden = false;
+        apply();
+      }
+    </script>
     <p id="filter-status" role="status"></p>
     <main>
 {%- if is_area -%}

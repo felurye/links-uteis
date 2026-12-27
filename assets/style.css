@@ -1,4 +1,4 @@
-/* Paleta e fontes de felurye.com.br; claro/escuro segue o sistema. */
+/* Paleta e fontes de felurye.com.br; claro/escuro segue o sistema, até a pessoa escolher no menu. */
 :root {
   color-scheme: light dark;
   --bg: light-dark(hsl(34 33% 95%), hsl(24 25% 10%));
@@ -31,6 +31,10 @@ header nav { display: flex; flex-wrap: wrap; align-items: center; justify-conten
 #filter-status:empty { display: none; }
 header a { color: var(--muted); text-decoration: none; }
 header a:hover { color: var(--primary); }
+.actions { display: flex; align-items: center; gap: .75rem; }
+#theme { display: flex; padding: .5rem; margin: -.5rem; background: none; border: 0; border-radius: 50%; color: var(--muted); cursor: pointer; }
+#theme:hover { color: var(--primary); }
+.logo img { display: block; margin: -.2rem; }
 footer { padding-block: 3rem; text-align: center; color: var(--muted); }
 
 h1 {
