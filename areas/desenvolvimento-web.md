@@ -50,6 +50,17 @@
 
 ## Cursos
 
+### [Codédex](https://www.codedex.io/)
+
+**Tags:** [Python, HTML, CSS, JavaScript]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Plataforma interativa para aprender Python, HTML, CSS e JavaScript por meio de aulas em formato de aventura, com exercícios, pontos de experiência e conquistas._
+
 ### [System Design - Designed to Scale](https://designed-to-scale.vercel.app/)
 
 **Tags:** [System Design, Arquitetura, Escalabilidade]
