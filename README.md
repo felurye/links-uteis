@@ -1,27 +1,21 @@
-# 🚀 Links Úteis para Tecnologia e Programação
+# Links Úteis
 
-Bem-vindo ao hub colaborativo de links úteis sobre tecnologia da informação e programação! Aqui você encontra recomendações organizadas por áreas de conhecimento, reunindo:
+Artigos, vídeos, cursos, livros e ferramentas de tecnologia e programação, organizados por área.
 
-- Artigos e tutoriais
-- Vídeos e palestras
-- Livros
-- Cursos
-- Ferramentas e documentação
-- Podcasts, newsletters e comunidades
-
-Cada arquivo `.md` representa uma área específica, facilitando a busca por recursos relevantes.
+**[Acessar o site](https://felurye.github.io/links-uteis/)**, com busca por título, tag ou texto, ou navegue pelos arquivos aqui mesmo.
 
 ## Como contribuir
 
-- Siga o template disponível em `.github/TEMPLATE.md` para adicionar novas recomendações.
-- Inclua sempre o título, link, breve descrição, tags, nível, indicação de gratuito/pago e data.
-- Prefira links oficiais ou de fontes reconhecidas.
-- Evite duplicidade de recomendações.
+**Por issue:** [abra uma issue](https://github.com/felurye/links-uteis/issues/new) com os links que quer sugerir. Pode ser mais de um (até 10 por issue). Quando a label `add-link` é aplicada, os links são validados e o Copilot abre um pull request com os aprovados.
 
-## Exemplo de recomendação
+**Por pull request:**
 
-```
-### [#](https://exemplo.com/css) Curso de CSS Moderno
+1. Confira se o link já não está no repositório.
+2. Adicione a recomendação no arquivo da área, dentro da seção certa (Artigos/Tutoriais, Cursos etc.), seguindo o formato abaixo.
+3. Prefira links oficiais ou de fontes reconhecidas.
+
+```markdown
+### [Curso de CSS Moderno](https://exemplo.com/css)
 
 **Tags:** [CSS, Front-end, Curso]
 **Nível:** Iniciante
@@ -29,15 +23,22 @@ Cada arquivo `.md` representa uma área específica, facilitando a busca por rec
 **Data:** 2026-03-15
 
 **Previa:**
+
 > _Curso completo sobre CSS, abordando layouts responsivos, flexbox e grid._
 ```
 
-## Organização
+O [template](.github/TEMPLATE.md) traz todas as seções prontas para copiar.
 
-- Cada área possui um arquivo `.md` próprio (ex: `css.md`, `javascript.md`, `inteligencia-artificial.md`).
-- Recomendações são agrupadas por categoria (artigos, vídeos, livros, etc).
-- O arquivo `AGENT.md` orienta agentes de IA sobre como criar e preencher arquivos.
+**Área nova:** crie um `nome-da-area.md` na raiz, com o título na primeira linha (ex: `# 🦀 Rust`). Ela aparece no site automaticamente.
 
----
+## Como o site funciona
 
-Contribua, explore e compartilhe conhecimento! ✨
+O GitHub Pages converte os `.md` da raiz com Jekyll a cada push na `main`, sem build nem dependências para instalar.
+
+| Arquivo | Função |
+| --- | --- |
+| `index.html` | Página inicial com a lista de áreas |
+| `_layouts/default.html` | Estrutura das páginas e dos cards |
+| `assets/` | Estilos e filtro de busca |
+| `.agents/skills/link-curator/SKILL.md` | Regras para agentes de IA adicionarem links |
+| `.github/workflows/link-curator.yml` | Valida os links da issue e aciona o Copilot (requer o secret `COPILOT_TOKEN`) |
