@@ -149,6 +149,17 @@
 
 > _Plataforma open source para gerenciar agentes de IA como uma equipe, com metas, hierarquia, orçamento por agente e registro das tarefas._
 
+### [Instagram Reel to Text Transcription Free Online | SpeakApp](https://speakapp.com/t/tools/instagram-transcript)
+
+**Tags:** [Transcrição, Instagram, IA, Ferramenta]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Ferramenta online que transforma o áudio de Reels do Instagram em texto em mais de 50 idiomas, sem necessidade de cadastro._
+
 ### [Spec Kit - GitHub](https://github.com/github/spec-kit)
 
 **Tags:** [Spec-Driven Development, Agentes de IA, Especificações, Open Source]
@@ -216,6 +227,17 @@
 **Previa:**
 
 > _Semana dedicada à Inteligência Artificial do curso CS50x, cobrindo conceitos de prompt engineering, sistemas de IA, redes neurais e transformers._
+
+### [Curso Gratuito: IA Generativa com JavaScript – Domine Aplicações Inteligentes!](https://techcommunity.microsoft.com/blog/desenvolvedoresbr/curso-gratuito-de-ia-generativa-com-javascript---domine-a-cria%c3%a7%c3%a3o-de-aplica%c3%a7%c3%b5es-/4273396)
+
+**Tags:** [IA Generativa, JavaScript, Azure, LangChain.js, Curso]
+**Nível:** Intermediário
+**Gratuito:** Sim
+**Data:** 2026-12-27
+
+**Previa:**
+
+> _Curso gratuito em português sobre criação de aplicações de IA generativa com JavaScript, com técnicas de desenvolvimento, publicação no Azure e uso de frameworks como LangChain.js._
 
 ### [The Basics of Generative AI - HKS SLATE](https://sites.google.com/g.harvard.edu/hksslate-genai/the-basics-of-generative-ai)
 
