@@ -1,0 +1,6 @@
+# As áreas ficam em areas/, mas o endereço no site continua sem a pasta: /java.html.
+defaults:
+  - scope:
+      path: areas
+    values:
+      permalink: /:basename:output_ext

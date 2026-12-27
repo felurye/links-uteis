@@ -46,7 +46,7 @@ Campos obrigatórios:
 
 ## 2. Seções de categoria
 
-Dentro de cada arquivo `.md`, os recursos são organizados nestas seções, nesta ordem:
+Dentro de cada arquivo `.md` de `areas/`, os recursos são organizados nestas seções, nesta ordem:
 
 1. **Artigos/Tutoriais**
 2. **Vídeos/Palestras**
@@ -63,7 +63,7 @@ Se um recurso se encaixar em mais de uma categoria, escolha a seção PRIMÁRIA.
 
 Antes de adicionar QUALQUER recurso:
 
-1. Busque no repositório por títulos ou URLs semelhantes (Grep em todos os `.md` da raiz).
+1. Busque no repositório por títulos ou URLs semelhantes (Grep em todos os `.md` de `areas/`).
 2. Verifique todos os arquivos de categoria existentes.
 3. Se encontrar duplicado ou quase-duplicado, reporte o arquivo e a linha ao usuário em vez de adicionar novamente.
 4. Só prossiga com a adição se o recurso for confirmado como único.
@@ -71,7 +71,7 @@ Antes de adicionar QUALQUER recurso:
 ## 4. Gerenciamento de arquivos
 
 - **Categoria existente**: adicione o recurso na seção correta, em ordem alfabética por título dentro da seção.
-- **Nova categoria**: crie um arquivo `nome-em-kebab-case.md` na raiz, seguindo o padrão dos arquivos existentes (ex: `rust.md`, `devops.md`). A primeira linha deve ser o título da área com emoji (ex: `# 🦀 Rust`), que é o nome exibido no site. Só crie um arquivo novo quando nenhuma categoria existente for um encaixe razoável - prefira reaproveitar uma nota próxima (como já ocorre entre `inteligencia-artificial.md` e `produtividade.md`) antes de fragmentar o conteúdo.
+- **Nova categoria**: crie um arquivo `nome-em-kebab-case.md` em `areas/`, seguindo o padrão dos arquivos existentes (ex: `rust.md`, `devops.md`). A primeira linha deve ser o título da área com emoji (ex: `# 🦀 Rust`), que é o nome exibido no site. Só crie um arquivo novo quando nenhuma categoria existente for um encaixe razoável - prefira reaproveitar uma nota próxima (como já ocorre entre `inteligencia-artificial.md` e `produtividade.md`) antes de fragmentar o conteúdo.
 - Links meramente correlatos a um tema de IA/produtividade/dev já coberto por uma nota existente devem entrar nela, mesmo que o nome do arquivo não seja uma correspondência exata ao assunto.
 
 ## 5. Checklist de qualidade (antes de finalizar)

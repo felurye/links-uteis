@@ -119,7 +119,8 @@ async function checkLink(original) {
 async function main() {
   const { ISSUE_TITLE = '', ISSUE_BODY = '', OUT_DIR = '.', GITHUB_OUTPUT } = process.env;
   const known = new Map();
-  for (const file of readdirSync('.').filter((f) => f.endsWith('.md') && f !== 'README.md')) {
+  for (const name of readdirSync('areas').filter((f) => f.endsWith('.md'))) {
+    const file = `areas/${name}`;
     for (const url of extractUrls(readFileSync(file, 'utf8'))) known.set(linkKey(url), file);
   }
 
@@ -150,7 +151,7 @@ async function main() {
   writeFileSync(join(OUT_DIR, 'report.md'), report.join('\n\n') + '\n');
   writeFileSync(join(OUT_DIR, 'approved.json'), JSON.stringify(approved));
 
-  writeFileSync(join(OUT_DIR, 'prompt.md'), `Leia .agents/skills/link-curator/SKILL.md e adicione os links abaixo aos arquivos .md da raiz, seguindo a skill.
+  writeFileSync(join(OUT_DIR, 'prompt.md'), `Leia .agents/skills/link-curator/SKILL.md e adicione os links abaixo aos arquivos .md da pasta areas/, seguindo a skill.
 A data de hoje é ${new Date().toISOString().slice(0, 10)}.
 
 Regras:
@@ -159,7 +160,7 @@ Regras:
 - Crie uma recomendação por link, no arquivo e na seção corretos.
 - Não adicione links que não sejam sobre tecnologia ou programação, sem conteúdo útil, apenas promocionais, ou com conteúdo adulto, de ódio, apostas, pirataria ou golpe.
 - Não invente informações. Se não der para saber do que a página trata, não adicione o link.
-- Só acrescente: não altere nem remova recomendações existentes. Não use HTML e não edite o README.md.
+- Só acrescente: não altere nem remova recomendações existentes. Não use HTML e não edite nem crie arquivos fora de areas/.
 - Não faça commit nem abra pull request: isso é feito depois.
 - Você não tem acesso à internet: não diga que conferiu as páginas. Se o título e a descrição não deixarem claro se o conteúdo é gratuito, cite o link em "Links com aviso" como "gratuidade não confirmada".
 - Responda apenas com um resumo em Markdown, sem narrar o que está fazendo, com os títulos "## Links adicionados" (arquivo e seção), "## Links recusados" (com o motivo) e "## Links com aviso" (para conferência manual).

@@ -1,4 +1,4 @@
-// Copia para o repositório só os .md da raiz editados pelo Copilot, depois de conferir o conteúdo.
+// Copia para o repositório só os .md de areas/ editados pelo Copilot, depois de conferir o conteúdo.
 // Uso: node apply-changes.mjs <cópia editada> <approved.json>
 import { existsSync, lstatSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -24,7 +24,8 @@ function main([workDir, approvedFile]) {
   const approved = JSON.parse(readFileSync(approvedFile, 'utf8')).map((link) => link.url);
   const changes = [];
   const problems = [];
-  for (const file of readdirSync(workDir).filter((f) => f.endsWith('.md') && f !== 'README.md')) {
+  for (const name of readdirSync(join(workDir, 'areas')).filter((f) => f.endsWith('.md'))) {
+    const file = `areas/${name}`;
     if (!lstatSync(join(workDir, file)).isFile()) continue;
     const before = existsSync(file) ? readFileSync(file, 'utf8') : '';
     const after = readFileSync(join(workDir, file), 'utf8');
