@@ -40,7 +40,7 @@ Campos obrigatórios:
 - **Título**: nome claro e descritivo do recurso. Não copie o `<title>` da página com termos de propaganda ou SEO: prefira `SpeakApp - Instagram Transcript` a `Instagram Reel to Text Transcription Free Online | SpeakApp`.
 - **Tags**: 2-4 palavras-chave relevantes (em português quando aplicável).
 - **Nível**: sempre um entre Iniciante, Intermediário ou Avançado (ou uma combinação, ex: Intermediário/Avançado).
-- **Gratuito**: Sim ou Não, explícito.
+- **Gratuito**: Sim ou Não, explícito. Com plano grátis limitado, use Sim quando dá para usar o essencial sem pagar e Não quando a parte grátis é só uma amostra (ex: só os primeiros capítulos de um curso). Nos dois casos, informe o limite na prévia.
 - **Data**: data de hoje, no formato AAAA-MM-DD.
 - **Previa**: resumo de 1-2 frases em português, só com o que a página ou os dados recebidos confirmam. Inclua limites relevantes do plano gratuito, se conhecidos. Uma página em português pode divulgar um curso em outro idioma: só informe o idioma do conteúdo se ele estiver confirmado.
 
