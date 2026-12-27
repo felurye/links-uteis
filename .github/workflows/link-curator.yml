@@ -1,86 +1,89 @@
 name: Link Curator
 
+# Aplicar a label add-link (na abertura ou depois) valida os links da issue e
+# atribui a tarefa ao Copilot, que abre o pull request.
+# Só quem tem permissão no repositório aplica labels, então ela é a aprovação do pedido.
+# Requer o secret COPILOT_TOKEN: a API do Copilot não aceita o GITHUB_TOKEN.
+
 on:
   issues:
-    types: [opened, labeled]
+    types: [labeled]
   workflow_dispatch:
     inputs:
       pedido:
-        description: "Descreva o link a adicionar (ex: https://example.com para a categoria Python)"
+        description: "Link(s) a adicionar, separados por espaço (ex: https://example.com https://example.org)"
         required: true
         type: string
 
-permissions:
-  contents: write
-  issues: write
-  pull-requests: write
+permissions: {}
 
 jobs:
-  auto-label:
-    name: Label issues with URLs
-    runs-on: ubuntu-latest
-    if: github.event_name == 'issues' && github.event.action == 'opened'
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      ISSUE_BODY: ${{ github.event.issue.body }}
-    steps:
-      - name: Add add-link label if issue contains a URL
-        run: |
-          if echo "$ISSUE_BODY" | grep -qE 'https?://'; then
-            gh label create "add-link" \
-              --repo "$GITHUB_REPOSITORY" \
-              --color "0075ca" \
-              --description "Pedido de adicao de link" 2>/dev/null || true
-            gh issue edit "${{ github.event.issue.number }}" \
-              --repo "$GITHUB_REPOSITORY" \
-              --add-label "add-link"
-          fi
-
-  trigger-agent:
-    name: Trigger Link Curator agent
-    runs-on: ubuntu-latest
-    if: |
-      github.event_name == 'issues' &&
-      github.event.action == 'labeled' &&
-      github.event.label.name == 'add-link'
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    steps:
-      - name: Invoke agent via comment
-        run: |
-          gh issue comment "${{ github.event.issue.number }}" \
-            --repo "$GITHUB_REPOSITORY" \
-            --body "@github-copilot Adicione o(s) link(s) desta issue ao repositorio conforme as instrucoes da skill \`.claude/skills/link-curator/SKILL.md\`."
-
   manual-request:
-    name: Process workflow_dispatch request
-    runs-on: ubuntu-latest
+    name: Create issue from manual request
     if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
     env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Com o GITHUB_TOKEN, a label não dispararia o job curate.
+      GH_TOKEN: ${{ secrets.COPILOT_TOKEN }}
+      GH_REPO: ${{ github.repository }}
       PEDIDO: ${{ inputs.pedido }}
     steps:
-      - name: Ensure add-link label exists
+      - name: Create labeled issue
         run: |
-          gh label create "add-link" \
-            --repo "$GITHUB_REPOSITORY" \
-            --color "0075ca" \
-            --description "Pedido de adicao de link" 2>/dev/null || true
+          gh label create add-link --color 0075ca --description "Pedido de adicao de link" 2>/dev/null || true
+          gh issue create --title "Adicionar links" --body "$PEDIDO" --label add-link
 
-      - name: Create issue and trigger agent
-        id: issue
-        run: |
-          ISSUE_URL=$(gh issue create \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "add-link: $PEDIDO" \
-            --body "$PEDIDO" \
-            --label "add-link")
-          ISSUE_NUM=$(echo "$ISSUE_URL" | grep -oE '[0-9]+$')
-          echo "number=$ISSUE_NUM" >> "$GITHUB_OUTPUT"
-          echo "Issue criada: $ISSUE_URL"
+  curate:
+    name: Validate links and assign Copilot
+    if: github.event_name == 'issues' && github.event.label.name == 'add-link'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
-      - name: Invoke agent
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Validate links
+        id: links
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          gh issue comment "${{ steps.issue.outputs.number }}" \
-            --repo "$GITHUB_REPOSITORY" \
-            --body "@github-copilot Adicione o(s) link(s) desta issue ao repositorio conforme as instrucoes da skill \`.claude/skills/link-curator/SKILL.md\`."
+          node --test .github/scripts/check-links.test.mjs
+          node .github/scripts/check-links.mjs
+
+      - name: Comment report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment "$ISSUE_NUMBER" --body-file report.md
+
+      - name: Assign to Copilot
+        if: steps.links.outputs.approved != '0'
+        env:
+          GH_TOKEN: ${{ secrets.COPILOT_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Configure o secret COPILOT_TOKEN"
+            exit 1
+          fi
+          # A API responde com sucesso mesmo quando ignora um responsável inválido.
+          gh api --method POST "repos/$GH_REPO/issues/$ISSUE_NUMBER/assignees" --input payload.json |
+            jq -e 'any(.assignees[]; .login | test("copilot"; "i"))' ||
+            { echo "::error::Copilot não foi atribuído: confira o COPILOT_TOKEN e se o agente está ativo no repositório"; exit 1; }
+
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: gh issue comment "$ISSUE_NUMBER" --body "⚠️ Não consegui enviar a tarefa ao Copilot. [Ver o erro]($RUN_URL)."
