@@ -161,7 +161,8 @@ Regras:
 - Não invente informações. Se não der para saber do que a página trata, não adicione o link.
 - Só acrescente: não altere nem remova recomendações existentes. Não use HTML e não edite o README.md.
 - Não faça commit nem abra pull request: isso é feito depois.
-- Responda apenas com um resumo em Markdown: links adicionados (arquivo e seção), links recusados com o motivo e links com aviso, para conferência manual.
+- Você não tem acesso à internet: não diga que conferiu as páginas. Se o título e a descrição não deixarem claro se o conteúdo é gratuito, cite o link em "Links com aviso" como "gratuidade não confirmada".
+- Responda apenas com um resumo em Markdown, sem narrar o que está fazendo, com os títulos "## Links adicionados" (arquivo e seção), "## Links recusados" (com o motivo) e "## Links com aviso" (para conferência manual).
 
 Links validados (JSON):
 ${JSON.stringify(approved, null, 2)}

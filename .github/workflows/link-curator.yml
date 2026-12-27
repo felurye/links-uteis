@@ -80,7 +80,10 @@ jobs:
           copilot --silent --prompt "$(cat "$OUT_DIR/prompt.md")" \
             --available-tools='view,create,edit,apply_patch,glob,grep,rg' \
             --allow-tool='read,write' \
-            --disable-builtin-mcps --no-ask-user --no-auto-update > "$OUT_DIR/summary.md"
+            --disable-builtin-mcps --no-ask-user --no-auto-update > "$OUT_DIR/output.md"
+          # Descarta a narração antes do primeiro título; sem título, mantém tudo.
+          sed -n '/^#/,$p' "$OUT_DIR/output.md" > "$OUT_DIR/summary.md"
+          [ -s "$OUT_DIR/summary.md" ] || cp "$OUT_DIR/output.md" "$OUT_DIR/summary.md"
           cat "$OUT_DIR/summary.md"
 
       - name: Open pull request
