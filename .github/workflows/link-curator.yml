@@ -1,9 +1,12 @@
 name: Link Curator
 
-# Aplicar a label add-link (na abertura ou depois) valida os links da issue e
-# atribui a tarefa ao Copilot, que abre o pull request.
+# Aplicar a label add-link (na abertura ou depois) valida os links da issue, pede ao
+# Copilot CLI para escrever as recomendações e abre um pull request com elas.
 # Só quem tem permissão no repositório aplica labels, então ela é a aprovação do pedido.
-# Requer o secret COPILOT_TOKEN: a API do Copilot não aceita o GITHUB_TOKEN.
+#
+# Requer:
+# - secret COPILOT_TOKEN: fine-grained token com a permissão de conta "Copilot Requests"
+# - Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests"
 
 on:
   issues:
@@ -18,31 +21,20 @@ on:
 permissions: {}
 
 jobs:
-  manual-request:
-    name: Create issue from manual request
-    if: github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
-    env:
-      # Com o GITHUB_TOKEN, a label não dispararia o job curate.
-      GH_TOKEN: ${{ secrets.COPILOT_TOKEN }}
-      GH_REPO: ${{ github.repository }}
-      PEDIDO: ${{ inputs.pedido }}
-    steps:
-      - name: Create labeled issue
-        run: |
-          gh label create add-link --color 0075ca --description "Pedido de adicao de link" 2>/dev/null || true
-          gh issue create --title "Adicionar links" --body "$PEDIDO" --label add-link
-
   curate:
-    name: Validate links and assign Copilot
-    if: github.event_name == 'issues' && github.event.label.name == 'add-link'
+    name: Validate links and open pull request
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'add-link'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
-      contents: read
+      contents: write
       issues: write
+      pull-requests: write
     env:
       GH_REPO: ${{ github.repository }}
+      # Vazio na execução manual: o relatório fica só no resumo da execução.
       ISSUE_NUMBER: ${{ github.event.issue.number }}
+      OUT_DIR: ${{ github.workspace }}/../out
     steps:
       - uses: actions/checkout@v7
         with:
@@ -56,34 +48,72 @@ jobs:
         id: links
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+          ISSUE_BODY: ${{ github.event.issue.body || inputs.pedido }}
         run: |
+          mkdir -p "$OUT_DIR"
           node --test .github/scripts/check-links.test.mjs
           node .github/scripts/check-links.mjs
 
-      - name: Comment report
+      - name: Report validation
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue comment "$ISSUE_NUMBER" --body-file report.md
+        run: |
+          cat "$OUT_DIR/report.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$ISSUE_NUMBER" ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file "$OUT_DIR/report.md"
+          fi
 
-      - name: Assign to Copilot
+      # Trabalha em uma cópia, sem shell nem rede: só lê e edita arquivos.
+      - name: Write recommendations with Copilot
         if: steps.links.outputs.approved != '0'
         env:
-          GH_TOKEN: ${{ secrets.COPILOT_TOKEN }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_TOKEN }}
         run: |
-          if [ -z "$GH_TOKEN" ]; then
+          if [ -z "$COPILOT_GITHUB_TOKEN" ]; then
             echo "::error::Configure o secret COPILOT_TOKEN"
             exit 1
           fi
-          # A API responde com sucesso mesmo quando ignora um responsável inválido.
-          gh api --method POST "repos/$GH_REPO/issues/$ISSUE_NUMBER/assignees" --input payload.json |
-            jq -e 'any(.assignees[]; .login | test("copilot"; "i"))' ||
-            { echo "::error::Copilot não foi atribuído: confira o COPILOT_TOKEN e se o agente está ativo no repositório"; exit 1; }
+          npm install --global --silent @github/copilot@1
+          mkdir -p "$OUT_DIR/work"
+          git archive HEAD | tar -x -C "$OUT_DIR/work"
+          cd "$OUT_DIR/work"
+          copilot --silent --prompt "$(cat "$OUT_DIR/prompt.md")" \
+            --available-tools='view,create,edit,apply_patch,glob,grep,rg' \
+            --allow-tool='read,write' \
+            --disable-builtin-mcps --no-ask-user --no-auto-update > "$OUT_DIR/summary.md"
+          cat "$OUT_DIR/summary.md"
+
+      - name: Open pull request
+        if: steps.links.outputs.approved != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+          BRANCH: links/${{ github.event.issue.number || 'manual' }}-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          node .github/scripts/apply-changes.mjs "$OUT_DIR/work" "$OUT_DIR/approved.json"
+          git add -- '*.md'
+          if git diff --cached --quiet; then
+            { echo "Nenhum link foi adicionado."; echo; cat "$OUT_DIR/summary.md"; } > "$OUT_DIR/result.md"
+          else
+            git switch --create "$BRANCH"
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit --message "feat(links): add suggested links${ISSUE_NUMBER:+ from #$ISSUE_NUMBER}"
+            gh auth setup-git
+            git push origin "$BRANCH"
+            { cat "$OUT_DIR/summary.md"; echo; echo "${ISSUE_NUMBER:+Closes #$ISSUE_NUMBER}"; } > "$OUT_DIR/body.md"
+            url=$(gh pr create --base "$BASE_BRANCH" --head "$BRANCH" --body-file "$OUT_DIR/body.md" \
+              --title "feat(links): add suggested links${ISSUE_NUMBER:+ from #$ISSUE_NUMBER}")
+            echo "Pull request aberto para revisão: $url" > "$OUT_DIR/result.md"
+          fi
+          cat "$OUT_DIR/result.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$ISSUE_NUMBER" ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file "$OUT_DIR/result.md"
+          fi
 
       - name: Report failure
-        if: failure()
+        if: failure() && github.event.issue.number
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: gh issue comment "$ISSUE_NUMBER" --body "⚠️ Não consegui enviar a tarefa ao Copilot. [Ver o erro]($RUN_URL)."
+        run: gh issue comment "$ISSUE_NUMBER" --body "⚠️ Não consegui abrir o pull request. [Ver o erro]($RUN_URL)."

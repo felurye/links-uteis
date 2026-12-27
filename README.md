@@ -6,7 +6,7 @@ Artigos, vídeos, cursos, livros e ferramentas de tecnologia e programação, or
 
 ## Como contribuir
 
-**Por issue:** [abra uma issue](https://github.com/felurye/links-uteis/issues/new) com os links que quer sugerir. Pode ser mais de um (até 10 por issue). Quando a label `add-link` é aplicada, os links são validados e o Copilot abre um pull request com os aprovados.
+**Por issue:** [abra uma issue](https://github.com/felurye/links-uteis/issues/new) com os links que quer sugerir. Pode ser mais de um (até 10 por issue). Quando a label `add-link` é aplicada, os links são validados, o Copilot escreve as recomendações e um pull request é aberto para revisão.
 
 **Por pull request:**
 
@@ -41,4 +41,4 @@ O GitHub Pages converte os `.md` da raiz com Jekyll a cada push na `main`, sem b
 | `_layouts/default.html` | Estrutura das páginas e dos cards |
 | `assets/` | Estilos e filtro de busca |
 | `.agents/skills/link-curator/SKILL.md` | Regras para agentes de IA adicionarem links |
-| `.github/workflows/link-curator.yml` | Valida os links da issue e aciona o Copilot (requer o secret `COPILOT_TOKEN`) |
+| `.github/workflows/link-curator.yml` | Valida os links da issue e abre o pull request (requisitos no início do arquivo) |
