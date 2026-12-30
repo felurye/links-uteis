@@ -13,6 +13,17 @@
 
 > _Compara testes de contrato com testes baseados em JSON Schema e OpenAPI, mostrando o que cada abordagem garante entre serviços._
 
+### [Loja virtual desconfigurada, mas no ar: como perceber - 12happy](https://www.12hpy.com/pt/blog/online-store-looks-broken-not-down?utm_source=links-uteis&utm_medium=github&utm_campaign=world-brazil)
+
+**Tags:** [Testes Visuais, Monitoramento, E-commerce]
+**Nível:** Iniciante
+**Gratuito:** Sim
+**Data:** 2026-12-30
+
+**Previa:**
+
+> _Um teste com uma loja inventada, quebrada de sete jeitos: o que percebem o código de status, a busca de um texto no HTML e a comparação de capturas de tela, e quais dois defeitos nenhuma dessas três verificações percebe._
+
 ### [Os diferentes tipos de testes em software - Atlassian](https://www.atlassian.com/br/continuous-delivery/software-testing/types-of-software-testing)
 
 **Tags:** [Testes de Software, Tipos de Teste, QA]
